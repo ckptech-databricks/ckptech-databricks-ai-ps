@@ -1,0 +1,3 @@
+# V3.5 status
+
+Nine-sheet XLSX built with editable assumptions, formulas, financial number formatting, source register and cell comments. Local workbook calculation inspected for TCO and value, default formulas scanned for common errors, TCO summary preview rendered, ZIP integrity checked. Exact workbook Git blob SHA: 73e256d6eda8110a57596af4f2b65c19befbb270; SHA-256: 581dbfb93622e2ccdc507e756e59b1259684dbacede8d163fa7cc8692c77e334. Native desktop Excel recalculation not executed. No actual customer prices or measurements, Codex live evaluation, Databricks or competitor workspace execution, quote or approval. Python engine and workbook values will be checked against synthetic reference outputs in CI. Source scope and actual rate evidence remain open.

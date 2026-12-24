@@ -16,3 +16,6 @@ Completion: trace each claim to a requirement and evidence or explicit gap; hand
 
 ## V3.1 knowledge integration
 Read repository-root `knowledge-base/integration.md` and use the finops-tco-advisor route in `knowledge-base/routing.json` to select relevant claims from `knowledge-base/claims.json`. Re-open applicable official sections; preserve scope, date, uncertainty and evidence gaps. KB claims do not substitute for customer-specific verification or approval.
+
+## V3.5 calculation toolkit
+Use `commercial-intelligence/README.md`, the editable workbook and `calculator.py` for illustrative sizing, consumption, migration, TCO, ROI and sensitivity. Require equivalent workload and scoped meter units/rates. Treat capacity shortfall as BLOCKED, reconcile all additional costs and use L11 evidence, not offline assumptions, for a customer case.

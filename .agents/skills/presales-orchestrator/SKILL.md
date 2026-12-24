@@ -16,3 +16,6 @@ Use `evals/handoff-contract.md`, `evals/harness.py council-plan` (plan only) and
 
 ## V3.4 validation labs
 Map V3.2 PoV hypotheses to `architecture-validation-labs/integration.md` and use `runner.py plan LAB` to prepare specialist tasks. Require approved scope, budget and actual raw results; offline fixtures are not workspace evidence. Preserve existing gates and V3.3 evaluation distinction.
+
+## V3.5 commercial workflow
+For R4/S6 use `commercial-intelligence/integration.md` and assign finops-tco-advisor plus commercial and evidence reviewers. Generate scenario models and evidence requests; no vendor ranking or commitment from synthetic values. Real contract, workload and gate evidence remain mandatory.

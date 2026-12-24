@@ -19,3 +19,5 @@ V3.1 adds the [source-backed knowledge base](../../knowledge-base/README.md) wit
 V3.2 adds the [complete pre-sales playbook](../../presales-execution/README.md), worked fictional engagement and public procurement study library. Actual customer sign-off, full tender addenda review, live labs and agent runs remain open.
 
 V3.4 adds [15 architecture validation labs](../../architecture-validation-labs/README.md), offline fixtures, native starter procedures and observation evidence contracts. Actual workspace experiments and customer approvals remain open.
+
+V3.5 adds the [commercial intelligence and FinOps toolkit](../../commercial-intelligence/README.md), editable Excel workbook, Python calculation and source/finance templates. No live price, quote or observed workload is supplied.

@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.4
+# Databricks AI Pre-Sales Workbench V3.5
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -42,6 +42,11 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [15 decision-focused labs](architecture-validation-labs/README.md)
 - [Native sandbox runbook](architecture-validation-labs/native-runbook.md)
 - [Evidence and acceptance contract](architecture-validation-labs/evidence-contract.md)
+
+## Commercial intelligence and FinOps
+- [Commercial intelligence toolkit](commercial-intelligence/README.md)
+- [Editable Excel model](commercial-intelligence/models/workbench-v3.5-finops.xlsx)
+- [Methodology and source register](commercial-intelligence/methodology.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

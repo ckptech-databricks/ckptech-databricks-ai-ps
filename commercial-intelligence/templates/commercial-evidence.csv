@@ -1,0 +1,2 @@
+requirement_id,platform,component,sku_or_service,cloud,region,edition,usage_unit,quantity,measurement_period,effective_rate,currency,rate_effective_date,source_url_or_private_reference,source_section,source_checked_date,bundled_or_separate,correction_and_discount_basis,workload_or_invoice_reference,producer_role,reviewer_role,status,limitations
+R4,,,,,,,,,,,,,,,,,,,,,missing,

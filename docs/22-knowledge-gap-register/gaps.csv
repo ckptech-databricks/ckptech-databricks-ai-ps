@@ -1,11 +1,11 @@
 id,gap,severity,impact,owner,next evidence,status
 G01,Learner baseline unknown,high,targets not assessed,learner/mentor,unassisted and assisted baseline,open
 G02,No customer cloud/region/tier,high,feature scope and security unknown,customer architect,approved deployment context,open
-G03,No measured workloads or rates,high,no TCO or performance claim,FinOps/engineering,actual consumption and test data,open
+G03,V3.5 model authored; actual metering and effective rates missing,high,no real TCO or savings claim,FinOps/engineering,approved equivalent-workload evidence and effective rates,open
 G04,V3.4 offline lab fixtures 15 of 15 passed; live Databricks labs not run,high,actual architecture performance and controls unverified,learner/specialist,approved workspace logs and reviewed observations,open
 G05,Public RFP originals located and selected sections reviewed,medium,study library available but complete tender packs and reuse rights not verified,SA,review addenda and permission before actual bid use,open
 G06,GitHub write access verified,low,repository published,repository admin,verified main commit 1bb90a5 and prior 139-file delta,closed
 G07,V3.3 live runtime evaluation pending,high,Codex 0.180.0 installed on learner Mac but auth and actual agent execution unverified,principal architect,run smoke and council cases with independent trace review,open
 G08,Full feature and region parity audit incomplete,high,customer applicability unverified,platform architect,scoped feature and region checks,open
-G09,V3.4 CI baseline passed,low,84 automated tests and 15 offline fixtures passed; utility correctly blocked,repository admin,run 51661322873 at 255d42c; rerun on code changes,closed
+G09,V3.4 CI passed; V3.5 remote run pending,medium,84 baseline tests and 15 fixtures passed,repository admin,verify V3.5 CI,open
 G10,V2 byte equivalence not verified,medium,transmitted artifacts not independently matched,repository admin,compare original ZIP hashes,open

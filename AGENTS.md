@@ -20,3 +20,6 @@ Use `python3 evals/harness.py check` and `council-plan` for deterministic planni
 
 ## V3.4 architecture validation
 Read `architecture-validation-labs/README.md`, `integration.md` and `evidence-contract.md` in that folder. Use `runner.py plan LAB` for a specialist task packet and `offline` for synthetic reference tests only. Native starters require an authorized isolated sandbox, scoped budget and real specialists. Record raw observations privately; `assess` checks reported metrics and file hashes, not truth or approval. Never promote fixture results or unreviewed observations into the dossier. No automatic cloud calls or teardown; preserve policy and reviewer gates.
+
+## V3.5 commercial intelligence
+Use `commercial-intelligence/README.md`, the Excel model and `calculator.py` for illustrative workload economics only. Never equate DBUs, credits and CUs or treat hypothetical inputs as quotes. Confirm equivalent workload, security and actual capacity; use V3.4 L11 and relevant matched-workload labs for actual metering, invoice and contract evidence. No customer commitments, fabricated savings or automatic approval. Keep real inputs and outputs private.
