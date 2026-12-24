@@ -47,7 +47,9 @@ class WorkbenchTest(unittest.TestCase):
         out=w.plan(self.folder); names=[t['skill'] for t in out['task_packets']]; self.assertIn('enterprise-ai-architect',names); self.assertNotIn('migration-strategy-advisor',names); self.assertLess(names.index('architecture-red-team'),names.index('evidence-validation')); self.assertLess(names.index('evidence-validation'),names.index('executive-communication-advisor'))
     def test_utility_is_blocked(self): self.assertEqual(w.validate(ROOT/'examples/utility')['status'],'BLOCKED')
     def test_skill_packages(self):
-        files=list((ROOT/'.agents/skills').glob('*/SKILL.md')); self.assertEqual(len(files),16)
+        files=list((ROOT/'.agents/skills').glob('*/SKILL.md'))
+        routes=json.loads((ROOT/'knowledge-base/routing.json').read_text())
+        self.assertEqual({p.parent.name for p in files},set(routes['skills']))
         for p in files:
             s=p.read_text(); self.assertTrue(s.startswith(f'---\nname: {p.parent.name}\ndescription:')); self.assertIn('\n---\n',s)
             for ref in re.findall(r'\]\(([^)]+)\)',s):

@@ -7,5 +7,5 @@ G05,No authenticated public RFP confirmed,medium,synthetic examples only,SA,publ
 G06,GitHub write access verified,low,repository published,repository admin,verified main commit 1bb90a5 and prior 139-file delta,closed
 G07,Live model and subagent evaluations not executed,high,AI execution unverified,principal architect,recorded live eval runs,open
 G08,Full feature and region parity audit incomplete,high,customer applicability unverified,platform architect,scoped feature and region checks,open
-G09,Remote CI run not confirmed,medium,remote tests unverified,repository admin,successful workflow run,open
+G09,Remote CI failure detected and correction submitted,medium,remote test pass not yet verified,repository admin,verify new run after correcting outdated skill-count assertion,open
 G10,V2 byte equivalence not verified,medium,transmitted artifacts not independently matched,repository admin,compare original ZIP hashes,open
