@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "CONDITIONAL",
+        "BLOCKED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "source_scope": {
+            "type": "string"
+          },
+          "customer_applicability": {
+            "type": "string",
+            "enum": [
+              "unverified"
+            ]
+          },
+          "source_review": {
+            "type": "string",
+            "enum": [
+              "not_reopened",
+              "reported_reopened"
+            ]
+          },
+          "finding": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "claim_id",
+          "source_id",
+          "url",
+          "section",
+          "source_scope",
+          "customer_applicability",
+          "source_review",
+          "finding"
+        ]
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dissent": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_requests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "execution_note": {
+      "type": "string"
+    },
+    "requirement_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "ALL",
+        "NA"
+      ]
+    }
+  },
+  "required": [
+    "case_id",
+    "status",
+    "skills",
+    "agents",
+    "summary",
+    "claims",
+    "unknowns",
+    "risks",
+    "dissent",
+    "next_actions",
+    "evidence_requests",
+    "execution_note",
+    "requirement_ids",
+    "stage"
+  ]
+}

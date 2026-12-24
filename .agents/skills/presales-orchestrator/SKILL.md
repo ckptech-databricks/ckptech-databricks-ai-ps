@@ -10,3 +10,6 @@ Read repository-root `knowledge-base/integration.md` and use the presales-orches
 
 ## V3.2 lifecycle
 Read repository-root `presales-execution/operating-guide.md` and `presales-execution/stage-routing.json`; select relevant stages, skills and agents, draft private engagement artifacts and record stage exits separately from final evidence gates. Use the public RFP study library only for historical examples. Preserve mandatory unknowns and real approval requirements.
+
+## V3.3 handoff and runtime validation
+Use `evals/handoff-contract.md`, `evals/harness.py council-plan` (plan only) and `evals/README-v3.3.md`. When actually delegating, preserve role, requirement ID, scope, source claim, return trace, dissent and unknowns. Distinguish unavailable agent from observed delegation. Evaluation scores cannot satisfy production evidence gates.

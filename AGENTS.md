@@ -14,3 +14,6 @@ For architecture, customer discovery, pre-sales, validation and visual tasks, re
 
 ## V3.2 engagement execution
 For pre-sales tasks read `presales-execution/README.md`, `operating-guide.md` and `stage-routing.json` in that folder. Use the existing V3.1 retrieval rules and select relevant skills/subagents per stage. Worked artifacts are fictional drafts; never promote them to evidence. Keep all real records private, and do not submit bids or approve commitments automatically.
+
+## V3.3 evaluation
+Use `python3 evals/harness.py check` and `council-plan` for deterministic planning and catalog checks. Read `evals/README-v3.3.md` and `handoff-contract.md` in that folder. Live runs require an authorized signed-in CLI, explicit model and case budget, public-only checkout and private outputs outside the repo. Never infer agent execution from its configuration or output self-report. Preserve traces, failed results and dissent; independent review is required for live scores. Never convert evaluation handoffs into customer evidence or approval.

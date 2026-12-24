@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.2
+# Databricks AI Pre-Sales Workbench V3.3
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -31,6 +31,12 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Complete pre-sales playbook](presales-execution/README.md)
 - [Worked utility engagement](presales-execution/worked-utility/README.md)
 - [Public RFP and procurement study library](presales-execution/public-rfps/README.md)
+
+## AI expert council validation
+- [V3.3 evaluation harness](evals/README-v3.3.md)
+- [Intel Mac runtime runbook](evals/mac-runbook.md)
+- [Handoff contract and failure handling](evals/handoff-contract.md)
+- [Independent review rubric](evals/rubric.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)
