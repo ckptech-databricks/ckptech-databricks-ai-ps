@@ -1,0 +1,9 @@
+example,section,paraphrased_requirement,classification,draft_response,evidence_needed,status
+P01,6.3.1 p26,Transactional reliability and schema evolution,requirement,Propose governed table evaluation,Scoped docs and reconciliation tests,unknown
+P01,6.3.1 p27,On-premises infrastructure reference,deployment constraint,Clarify hosting before cloud proposal,Issuer clarification and OEM fit,blocked
+P01,6.2 p24,OEM design participation and written signoff,requirement,Request actual OEM review,Authorized reviewer and written approval,unknown
+P02,p1 scope,AI automation on existing Azure Databricks,notice scope,Propose outcome-based discovery,Full tender and baseline,unknown
+P02,p4 award criteria,Quality price and social value,notice criteria,Prepare scored response,Full evaluation instructions,unknown
+P03,sections 2 and 3,Subscription and resale authorization,IFB requirement,Request manufacturer authorization and quote,Current SKU terms and eligibility,unknown
+P04,sections 2 and 3,Maintain existing Delta workloads and control costs,RFP scope,Propose baseline monitoring and tuning,Measured runtime and usage baseline,unknown
+P04,sections 4 and 7,Operational deliverables and staffing proposal,RFP requirement,Provide named qualified resources only after approval,Verified team and estimate,unknown

@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.1
+# Databricks AI Pre-Sales Workbench V3.2
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -26,6 +26,11 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Enterprise Databricks Knowledge Base](knowledge-base/README.md)
 - [Source register](knowledge-base/source-register.md)
 - [Skill and agent routing](knowledge-base/integration.md)
+
+## Pre-sales execution
+- [Complete pre-sales playbook](presales-execution/README.md)
+- [Worked utility engagement](presales-execution/worked-utility/README.md)
+- [Public RFP and procurement study library](presales-execution/public-rfps/README.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

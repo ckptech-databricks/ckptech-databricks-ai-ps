@@ -1,0 +1,126 @@
+[
+  {
+    "id": "S0",
+    "name": "Qualification",
+    "output": "Sponsor, decision process, baseline, scope, constraints",
+    "artifact": "worked-utility/qualification.md",
+    "skills": [
+      "customer-discovery-advisor"
+    ],
+    "agents": [
+      "presales_advisor"
+    ],
+    "exit": "Pursue discovery only; disqualify hard mismatch"
+  },
+  {
+    "id": "S1",
+    "name": "Discovery",
+    "output": "Confirmed requirements, evidence, stakeholders, unknowns",
+    "artifact": "worked-utility/discovery.md",
+    "skills": [
+      "customer-discovery-advisor"
+    ],
+    "agents": [
+      "presales_advisor"
+    ],
+    "exit": "Customer owner confirms scope or conditional"
+  },
+  {
+    "id": "S2",
+    "name": "Architecture workshop",
+    "output": "Options, boundaries, ADRs, controls, gaps",
+    "artifact": "worked-utility/architecture.md",
+    "skills": [
+      "databricks-architecture-advisor",
+      "cloud-deployment-advisor",
+      "governance-security-advisor",
+      "migration-strategy-advisor",
+      "enterprise-ai-architect"
+    ],
+    "agents": [
+      "platform_architect",
+      "security_reviewer",
+      "ai_architect"
+    ],
+    "exit": "Architecture draft only; no production approval"
+  },
+  {
+    "id": "S3",
+    "name": "RFP and competition",
+    "output": "Clause matrix, exceptions, legal/commercial review",
+    "artifact": "worked-utility/rfp-response.md",
+    "skills": [
+      "rfp-response-advisor",
+      "competitive-intelligence-advisor"
+    ],
+    "agents": [
+      "presales_advisor",
+      "commercial_advisor"
+    ],
+    "exit": "Bid/no-bid; unknown mandatory clause blocks submission"
+  },
+  {
+    "id": "S4",
+    "name": "Demonstration",
+    "output": "Rehearsed persona story and observed results",
+    "artifact": "worked-utility/demo.md",
+    "skills": [
+      "spark-performance-advisor",
+      "delta-optimization-advisor",
+      "enterprise-ai-architect"
+    ],
+    "agents": [
+      "data_performance",
+      "ai_architect"
+    ],
+    "exit": "Authorized sandbox only; failed demo disclosed"
+  },
+  {
+    "id": "S5",
+    "name": "Proof of value",
+    "output": "Agreed gates, representative tests, raw evidence",
+    "artifact": "worked-utility/pov.md",
+    "skills": [
+      "proof-of-value-advisor",
+      "architecture-red-team",
+      "evidence-validation"
+    ],
+    "agents": [
+      "data_performance",
+      "security_reviewer",
+      "red_team",
+      "evidence_reviewer"
+    ],
+    "exit": "All applicable evidence and real reviews; otherwise blocked"
+  },
+  {
+    "id": "S6",
+    "name": "Commercial and executive",
+    "output": "Equal workload TCO, risk, decision, signed scope",
+    "artifact": "worked-utility/commercial-executive.md",
+    "skills": [
+      "finops-tco-advisor",
+      "executive-communication-advisor"
+    ],
+    "agents": [
+      "commercial_advisor",
+      "evidence_reviewer"
+    ],
+    "exit": "No quote or production promise without approvals"
+  },
+  {
+    "id": "S7",
+    "name": "Delivery handoff",
+    "output": "Requirements, commitments, open risks, acceptance, owners",
+    "artifact": "worked-utility/handoff.md",
+    "skills": [
+      "presales-orchestrator",
+      "minimal-architecture-visuals"
+    ],
+    "agents": [
+      "platform_architect",
+      "evidence_reviewer"
+    ],
+    "exit": "No implementation until authorized; record actual handoff"
+  }
+]

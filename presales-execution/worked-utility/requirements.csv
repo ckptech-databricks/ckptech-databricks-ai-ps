@@ -1,0 +1,5 @@
+id,summary,kb_claims,stage_artifact,priority,status
+R1,Telemetry freshness and loss,C04 C11 C16,pov.md,mandatory,draft
+R2,Read-only ETRM and no OT write,C10 C11 C14 C17,pov.md,mandatory,draft
+R3,ACL-aware RAG and optional graph,C10 C19 C20 C21,pov.md,mandatory,draft
+R4,Equivalent workload comparison,C07 C22 C23,commercial-executive.md,mandatory,draft

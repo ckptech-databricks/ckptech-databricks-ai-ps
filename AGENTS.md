@@ -11,3 +11,6 @@ This repository is public and contains synthetic examples only. Keep real engage
 
 ## V3.1 knowledge retrieval
 For architecture, customer discovery, pre-sales, validation and visual tasks, read `knowledge-base/README.md` and `knowledge-base/integration.md`. Use the skill or agent route in `knowledge-base/routing.json` and select applicable claims from `claims.json`. Re-open official sections and record scope, date, applicability and evidence gaps. Documentation is not customer evidence or approval. Continue using existing dossier gates and the approved visual skill; publish only with authorization.
+
+## V3.2 engagement execution
+For pre-sales tasks read `presales-execution/README.md`, `operating-guide.md` and `stage-routing.json` in that folder. Use the existing V3.1 retrieval rules and select relevant skills/subagents per stage. Worked artifacts are fictional drafts; never promote them to evidence. Keep all real records private, and do not submit bids or approve commitments automatically.

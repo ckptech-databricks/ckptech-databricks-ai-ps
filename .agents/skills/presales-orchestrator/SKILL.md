@@ -7,3 +7,6 @@ Read `AGENTS.md`, `orchestration/README.md`, and the sanitized engagement contex
 
 ## V3.1 knowledge integration
 Read repository-root `knowledge-base/integration.md` and use the presales-orchestrator route in `knowledge-base/routing.json` to select relevant claims from `knowledge-base/claims.json`. Re-open applicable official sections; preserve scope, date, uncertainty and evidence gaps. KB claims do not substitute for customer-specific verification or approval.
+
+## V3.2 lifecycle
+Read repository-root `presales-execution/operating-guide.md` and `presales-execution/stage-routing.json`; select relevant stages, skills and agents, draft private engagement artifacts and record stage exits separately from final evidence gates. Use the public RFP study library only for historical examples. Preserve mandatory unknowns and real approval requirements.

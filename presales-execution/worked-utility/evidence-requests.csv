@@ -1,0 +1,22 @@
+requirement_id,gate,kind,proposed_owner,requested_artifact,status
+R1,requirements,human-review,business-owner,confirmed threshold,missing
+R1,documentation,official-doc,architect,applicable ingestion source,missing
+R1,correctness,experiment,data-engineer,event replay logs,missing
+R1,performance-economics,experiment,finops-reviewer,peak metrics,missing
+R1,performance-economics,commercial-record,finops-reviewer,scoped cost basis,missing
+R1,reliability,experiment,sre-reviewer,restart drill,missing
+R2,security,experiment,security-reviewer,negative OT write and access logs,missing
+R2,security,human-review,security-reviewer,control review,missing
+R2,correctness,experiment,data-engineer,reconciliation logs,missing
+R2,reliability,experiment,sre-reviewer,recovery logs,missing
+R3,documentation,official-doc,architect,applicable retrieval docs,missing
+R3,security,experiment,security-reviewer,ACL denial logs,missing
+R3,security,human-review,security-reviewer,AI access review,missing
+R3,correctness,experiment,data-engineer,labeled retrieval evaluation,missing
+R3,performance-economics,experiment,finops-reviewer,latency and metering,missing
+R3,performance-economics,commercial-record,finops-reviewer,rate basis,missing
+R4,requirements,human-review,business-owner,approved equivalent workloads,missing
+R4,performance-economics,experiment,finops-reviewer,equal workload runs,missing
+R4,performance-economics,commercial-record,finops-reviewer,actual rates,missing
+R4,commercial,commercial-record,commercial-owner,approved scope and quote,missing
+R4,commercial,human-review,commercial-owner,commercial approval,missing

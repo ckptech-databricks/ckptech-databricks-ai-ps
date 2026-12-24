@@ -15,3 +15,5 @@
 First module and assessment: ../01-learning-roadmap/first-practical-assessment.md. Initial release is a reusable foundation, not exhaustive engineering specifications. Full vendor-specific feature audit, verified RFP procurement examples, actual assessment answers and executed platform experiments remain open. Original prompt not copied to public-target package; outputs are derived from it.
 
 V3.1 adds the [source-backed knowledge base](../../knowledge-base/README.md) with scoped claims and routing. Full vendor audit and live experiments remain open.
+
+V3.2 adds the [complete pre-sales playbook](../../presales-execution/README.md), worked fictional engagement and public procurement study library. Actual customer sign-off, full tender addenda review, live labs and agent runs remain open.
