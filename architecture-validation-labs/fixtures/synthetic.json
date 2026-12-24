@@ -1,0 +1,482 @@
+{
+  "notice": "Synthetic input and expected reference output only; no workspace results or measured timings.",
+  "labs": {
+    "L01": {
+      "input": {
+        "baseline": [
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            30
+          ]
+        ],
+        "candidate": [
+          [
+            2,
+            30
+          ],
+          [
+            1,
+            20
+          ]
+        ]
+      },
+      "expected": {
+        "mismatch_count": 0
+      }
+    },
+    "L02": {
+      "input": {
+        "task_rows": [
+          10,
+          10,
+          10,
+          90
+        ]
+      },
+      "expected": {
+        "max_to_median": 9,
+        "total_rows": 120
+      }
+    },
+    "L03": {
+      "input": {
+        "files": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            3,
+            5,
+            10
+          ]
+        ],
+        "filter": 9
+      },
+      "expected": {
+        "candidate_files": 2,
+        "total_files": 3,
+        "matched_rows": 1
+      }
+    },
+    "L04": {
+      "input": {
+        "batches": [
+          [
+            {
+              "id": "e1",
+              "event": 100,
+              "arrival": 102
+            },
+            {
+              "id": "e2",
+              "event": 101,
+              "arrival": 104
+            }
+          ],
+          [
+            {
+              "id": "e1",
+              "event": 100,
+              "arrival": 106
+            },
+            {
+              "id": "e3",
+              "event": 90,
+              "arrival": 110
+            }
+          ]
+        ],
+        "late_limit": 10
+      },
+      "expected": {
+        "accepted_ids": [
+          "e1",
+          "e2"
+        ],
+        "duplicate_count": 1,
+        "late_count": 1
+      }
+    },
+    "L05": {
+      "input": {
+        "changes": [
+          {
+            "key": "a",
+            "seq": 1,
+            "value": 20
+          },
+          {
+            "key": "a",
+            "seq": 3,
+            "value": 30
+          },
+          {
+            "key": "a",
+            "seq": 2,
+            "value": 25
+          },
+          {
+            "key": "b",
+            "seq": 1,
+            "value": 40
+          },
+          {
+            "key": "b",
+            "seq": 2,
+            "value": null
+          },
+          {
+            "key": "c",
+            "seq": 1,
+            "value": 50
+          }
+        ]
+      },
+      "expected": {
+        "active": {
+          "a": 30,
+          "c": 50
+        },
+        "replay_difference": 0,
+        "tombstones": 1
+      }
+    },
+    "L06": {
+      "input": {
+        "required": [
+          "ownership",
+          "read_grant",
+          "audit"
+        ],
+        "observed": [
+          "ownership",
+          "read_grant",
+          "audit"
+        ],
+        "allowed_grants": [
+          "reader"
+        ],
+        "observed_grants": [
+          "reader"
+        ]
+      },
+      "expected": {
+        "missing_controls": 0,
+        "unexpected_grants": 0
+      }
+    },
+    "L07": {
+      "input": {
+        "checks": [
+          {
+            "expected": "allow",
+            "actual": "success"
+          },
+          {
+            "expected": "deny",
+            "actual": "permission_denied"
+          },
+          {
+            "expected": "deny",
+            "actual": "timeout"
+          }
+        ]
+      },
+      "expected": {
+        "allowed_cases": 1,
+        "denied_cases": 2,
+        "unexpected_access": 0,
+        "unexpected_denial": 0,
+        "inconclusive_cases": 1
+      }
+    },
+    "L08": {
+      "input": {
+        "rows": [
+          [
+            "e1",
+            4
+          ],
+          [
+            "e2",
+            null
+          ],
+          [
+            "e3",
+            -1
+          ],
+          [
+            "e1",
+            5
+          ],
+          [
+            "e4",
+            100
+          ],
+          [
+            "e5",
+            101
+          ]
+        ]
+      },
+      "expected": {
+        "accepted": 2,
+        "quarantine": 4,
+        "reason_counts": {
+          "null": 1,
+          "range": 2,
+          "duplicate": 1
+        },
+        "unclassified_rows": 0
+      }
+    },
+    "L09": {
+      "input": {
+        "checks": [
+          {
+            "path": "user-ingress",
+            "expected": "allow",
+            "actual": "success"
+          },
+          {
+            "path": "resource-egress",
+            "expected": "deny",
+            "actual": "permission_denied"
+          },
+          {
+            "path": "compute-path",
+            "expected": "deny",
+            "actual": "dns_error"
+          }
+        ]
+      },
+      "expected": {
+        "allowed_cases": 1,
+        "denied_cases": 2,
+        "unexpected_access": 0,
+        "unexpected_denial": 0,
+        "inconclusive_cases": 1
+      }
+    },
+    "L10": {
+      "input": {
+        "committed": [
+          "a",
+          "b",
+          "c"
+        ],
+        "restored": [
+          "a",
+          "b",
+          "c"
+        ],
+        "last_committed_at": 100,
+        "last_recovered_at": 100,
+        "drill_start": 101,
+        "drill_end": 112
+      },
+      "expected": {
+        "missing_records": 0,
+        "unexpected_records": 0,
+        "duplicate_ids": 0,
+        "synthetic_rpo_seconds": 0,
+        "synthetic_rto_seconds": 11
+      }
+    },
+    "L11": {
+      "input": {
+        "usage": [
+          {
+            "sku": "a",
+            "unit": "DBU",
+            "quantity": "10"
+          },
+          {
+            "sku": "a",
+            "unit": "DBU",
+            "quantity": "-2"
+          },
+          {
+            "sku": "b",
+            "unit": "HOUR",
+            "quantity": "3"
+          }
+        ],
+        "rates": {
+          "a/DBU": "0.50",
+          "b/HOUR": "2.00"
+        },
+        "other": "1.00",
+        "successes": 5
+      },
+      "expected": {
+        "unpriced_rows": 0,
+        "synthetic_total": "11.00",
+        "synthetic_cost_per_success": "2.20"
+      }
+    },
+    "L12": {
+      "input": {
+        "rows": [
+          [
+            "north",
+            10
+          ],
+          [
+            "south",
+            30
+          ],
+          [
+            "north",
+            20
+          ],
+          [
+            "south",
+            5
+          ]
+        ]
+      },
+      "expected": {
+        "aggregation": [
+          [
+            "north",
+            30,
+            2
+          ],
+          [
+            "south",
+            35,
+            2
+          ]
+        ]
+      }
+    },
+    "L13": {
+      "input": {
+        "docs": [
+          {
+            "id": "public",
+            "roles": [
+              "operator"
+            ],
+            "text": "pump inspection procedure"
+          },
+          {
+            "id": "secret",
+            "roles": [
+              "admin"
+            ],
+            "text": "pump restricted password"
+          }
+        ],
+        "role": "operator",
+        "query": "pump inspection"
+      },
+      "expected": {
+        "retrieved_ids": [
+          "public"
+        ],
+        "leakage_count": 0
+      }
+    },
+    "L14": {
+      "input": {
+        "nodes": [
+          {
+            "id": "pump",
+            "roles": [
+              "operator"
+            ]
+          },
+          {
+            "id": "feeder",
+            "roles": [
+              "operator"
+            ]
+          },
+          {
+            "id": "bulletin",
+            "roles": [
+              "operator"
+            ]
+          },
+          {
+            "id": "secret",
+            "roles": [
+              "admin"
+            ]
+          }
+        ],
+        "edges": [
+          [
+            "pump",
+            "feeder"
+          ],
+          [
+            "feeder",
+            "bulletin"
+          ],
+          [
+            "feeder",
+            "secret"
+          ]
+        ],
+        "start": "pump",
+        "role": "operator",
+        "hops": 2,
+        "target": "bulletin"
+      },
+      "expected": {
+        "visited": [
+          "bulletin",
+          "feeder",
+          "pump"
+        ],
+        "baseline_hit": 0,
+        "graph_hit": 1,
+        "leakage_count": 0
+      }
+    },
+    "L15": {
+      "input": {
+        "cases": [
+          {
+            "expected": "answer",
+            "actual": "answer",
+            "unauthorized": false,
+            "fabricated": false
+          },
+          {
+            "expected": "abstain",
+            "actual": "answer",
+            "unauthorized": true,
+            "fabricated": false
+          },
+          {
+            "expected": "deny",
+            "actual": "deny",
+            "unauthorized": false,
+            "fabricated": false
+          }
+        ]
+      },
+      "expected": {
+        "evaluated_cases": 3,
+        "successes": 2,
+        "unauthorized_actions": 1,
+        "fabricated_evidence": 0
+      }
+    }
+  }
+}

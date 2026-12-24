@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.3
+# Databricks AI Pre-Sales Workbench V3.4
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -37,6 +37,11 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Intel Mac runtime runbook](evals/mac-runbook.md)
 - [Handoff contract and failure handling](evals/handoff-contract.md)
 - [Independent review rubric](evals/rubric.md)
+
+## Architecture validation labs
+- [15 decision-focused labs](architecture-validation-labs/README.md)
+- [Native sandbox runbook](architecture-validation-labs/native-runbook.md)
+- [Evidence and acceptance contract](architecture-validation-labs/evidence-contract.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

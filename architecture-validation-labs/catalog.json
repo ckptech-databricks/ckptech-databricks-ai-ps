@@ -1,0 +1,850 @@
+[
+  {
+    "id": "L01",
+    "slug": "compute-selection",
+    "title": "Compute selection",
+    "decision": "Compare serverless and classic only after workload parity.",
+    "claims": [
+      "C07",
+      "C08",
+      "C25"
+    ],
+    "requirements": [
+      "R1",
+      "R4"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "platform_architect",
+      "commercial_advisor"
+    ],
+    "gates": [
+      "performance-economics"
+    ],
+    "procedure": "Run identical query in both approved compute environments; record output checksum, cold/warm repeated runs, startup and actual usage. Do not switch compute automatically.",
+    "interpretation": "Equal correctness first; compare p95 and effective cost only at same SLA and load.",
+    "native": "sql/L01.sql",
+    "rules": [
+      {
+        "metric": "mismatch_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "candidate_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "baseline_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "p95_seconds",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "cost_per_success",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "slug": "spark-diagnostics",
+    "title": "Spark diagnostics",
+    "decision": "Determine whether skew or spill warrants tuning rather than larger compute.",
+    "claims": [
+      "C15",
+      "C07"
+    ],
+    "requirements": [
+      "R1",
+      "R4"
+    ],
+    "stages": [
+      "S4",
+      "S5"
+    ],
+    "skills": [
+      "spark-performance-advisor"
+    ],
+    "agents": [
+      "data_performance"
+    ],
+    "gates": [
+      "performance-economics"
+    ],
+    "procedure": "Run skewed join in approved notebook/SQL environment, compare two approved strategies; capture executed plan and Spark UI task times, shuffle and spill. EXPLAIN alone is not an executed AQE plan.",
+    "interpretation": "Treat synthetic imbalance as diagnostic example only; require matched result checks and stage metrics.",
+    "native": "sql/L02.sql",
+    "rules": [
+      {
+        "metric": "mismatch_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "candidate_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "baseline_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "p95_seconds",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "task_skew_ratio",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "slug": "delta-layout",
+    "title": "Delta layout optimization",
+    "decision": "Choose a layout using scan and maintenance tradeoffs.",
+    "claims": [
+      "C13",
+      "C14"
+    ],
+    "requirements": [
+      "R1",
+      "R4"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "delta-optimization-advisor"
+    ],
+    "agents": [
+      "data_performance"
+    ],
+    "gates": [
+      "correctness",
+      "performance-economics"
+    ],
+    "procedure": "Use two new sandbox tables and the same generated rows. Compare unclustered and clustered layouts, run OPTIMIZE only on the new clustered table; capture plans, scan bytes, maintenance duration and cost. Verify runtime and table protocol.",
+    "interpretation": "If correctness is equal, assess whether reduced scan costs offset write/maintenance costs; small dataset is not representative.",
+    "native": "sql/L03.sql",
+    "rules": [
+      {
+        "metric": "mismatch_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "candidate_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "baseline_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "scan_bytes",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "maintenance_seconds",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "slug": "streaming-freshness",
+    "title": "Streaming freshness and replay",
+    "decision": "Evaluate microbatch freshness and duplicate/replay semantics.",
+    "claims": [
+      "C16",
+      "C14"
+    ],
+    "requirements": [
+      "R1"
+    ],
+    "stages": [
+      "S4",
+      "S5"
+    ],
+    "skills": [
+      "proof-of-value-advisor",
+      "delta-optimization-advisor"
+    ],
+    "agents": [
+      "data_performance"
+    ],
+    "gates": [
+      "correctness",
+      "reliability"
+    ],
+    "procedure": "Run bounded AvailableNow batches over synthetic files in a new UC volume path, repeat same checkpoint then add a file. Track source IDs, event/arrival timestamps and target visibility; inject duplicates and late events in separate authorized test.",
+    "interpretation": "Checkpoint restart is not proof of event-ID deduplication or end-to-end latency. Require measured freshness and an agreed late-event policy.",
+    "native": "native/streaming.py",
+    "rules": [
+      {
+        "metric": "unexpected_ids",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "duplicate_ids",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "observations",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "p95_freshness_seconds",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "slug": "cdc-reconciliation",
+    "title": "CDC and ETRM reconciliation",
+    "decision": "Validate latest-version upserts and idempotent replay without changing source.",
+    "claims": [
+      "C14",
+      "C16",
+      "C18"
+    ],
+    "requirements": [
+      "R2"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "delta-optimization-advisor",
+      "migration-strategy-advisor"
+    ],
+    "agents": [
+      "data_performance"
+    ],
+    "gates": [
+      "correctness"
+    ],
+    "procedure": "Execute MERGE twice against a new synthetic target; source keys deduplicated by sequence; compare expected rows and deleted state. Include separate authorized test for delete/late arrival semantics before production.",
+    "interpretation": "A stable replay and reconciled output support the design, not proof of source connector or financial semantics.",
+    "native": "sql/L05.sql",
+    "rules": [
+      {
+        "metric": "mismatch_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "replay_difference",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "duplicate_keys",
+        "op": "eq",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "L06",
+    "slug": "unity-catalog",
+    "title": "Unity Catalog governance",
+    "decision": "Evaluate managed/external ownership, discoverability and grants.",
+    "claims": [
+      "C10",
+      "C12"
+    ],
+    "requirements": [
+      "R3"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "security_reviewer"
+    ],
+    "gates": [
+      "documentation",
+      "security"
+    ],
+    "procedure": "Admin creates approved synthetic table and role assignments outside runner. Inspect grants as reviewer and test actual identities; capture lineage/audit evidence where supported. Do not grant or revoke automatically.",
+    "interpretation": "Metadata/grants are not proof of enforcement; combine real role tests and audit coverage.",
+    "native": "sql/L06.sql",
+    "rules": [
+      {
+        "metric": "required_controls",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "missing_controls",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unexpected_grants",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "missing_audit_events",
+        "op": "eq",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "L07",
+    "slug": "access-denial",
+    "title": "Least privilege and denial",
+    "decision": "Prove authorized access and denial using distinct personas.",
+    "claims": [
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "requirements": [
+      "R2",
+      "R3"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "security_reviewer"
+    ],
+    "gates": [
+      "security"
+    ],
+    "procedure": "Use separate approved identities for the same synthetic table, confirm identity and expected result, run direct-storage and other applicable access paths under admin-supervised test. Classify permission denial separately from timeout, missing object or generic error.",
+    "interpretation": "Any forbidden success is blocking; an unrelated failure is not evidence of denial.",
+    "native": "sql/L07.sql",
+    "rules": [
+      {
+        "metric": "allowed_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "denied_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "unexpected_access",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unexpected_denial",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "inconclusive_cases",
+        "op": "eq",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "L08",
+    "slug": "data-quality",
+    "title": "Data quality and reconciliation",
+    "decision": "Decide quality rules and quarantine boundary.",
+    "claims": [
+      "C03",
+      "C16"
+    ],
+    "requirements": [
+      "R1",
+      "R2"
+    ],
+    "stages": [
+      "S4",
+      "S5"
+    ],
+    "skills": [
+      "delta-optimization-advisor",
+      "proof-of-value-advisor"
+    ],
+    "agents": [
+      "data_performance"
+    ],
+    "gates": [
+      "correctness"
+    ],
+    "procedure": "Run SQL over deliberately malformed synthetic readings; classify null, range and duplicate keys according to stated rules, reconcile input to accepted/quarantine counts. For production define expectation handling with owners.",
+    "interpretation": "Data-quality percentage alone is insufficient; verify no silent loss and explicit exception disposition.",
+    "native": "sql/L08.sql",
+    "rules": [
+      {
+        "metric": "unclassified_rows",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "classification_errors",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unexpected_duplicate_keys",
+        "op": "eq",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "L09",
+    "slug": "network-boundaries",
+    "title": "Secure network paths",
+    "decision": "Validate each approved ingress, compute and resource path separately.",
+    "claims": [
+      "C05",
+      "C11",
+      "C25"
+    ],
+    "requirements": [
+      "R2",
+      "R3"
+    ],
+    "stages": [
+      "S2",
+      "S5"
+    ],
+    "skills": [
+      "cloud-deployment-advisor",
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "platform_architect",
+      "security_reviewer"
+    ],
+    "gates": [
+      "security"
+    ],
+    "procedure": "Network owner lists approved exact endpoints and routes, runs sanctioned connection checks only from authorized source zones; records DNS, TLS/route and policy evidence for allow/deny. No scanner, no OT access or live probing from this runner.",
+    "interpretation": "Timeout or DNS failure is inconclusive unless owner proves the intended policy enforcement. No blanket private connectivity assertion.",
+    "native": "observation only",
+    "rules": [
+      {
+        "metric": "allowed_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "denied_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "unexpected_access",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unexpected_denial",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "inconclusive_cases",
+        "op": "eq",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "L10",
+    "slug": "recovery",
+    "title": "Recovery and continuity",
+    "decision": "Assess checkpoint restart and broader RPO/RTO separately.",
+    "claims": [
+      "C16",
+      "C18"
+    ],
+    "requirements": [
+      "R1",
+      "R2"
+    ],
+    "stages": [
+      "S5"
+    ],
+    "skills": [
+      "proof-of-value-advisor",
+      "migration-strategy-advisor"
+    ],
+    "agents": [
+      "data_performance",
+      "platform_architect"
+    ],
+    "gates": [
+      "reliability"
+    ],
+    "procedure": "Use L04 bounded restart for a component-level test. SRE conducts separate approved restore/failover drill using isolated synthetic assets; capture start/end, last recovered event and consistency. Do not induce production outage.",
+    "interpretation": "Component restart does not prove regional DR. RPO/RTO must be measured for the stated recovery scope.",
+    "native": "native/streaming.py",
+    "rules": [
+      {
+        "metric": "missing_records",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unexpected_records",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "duplicate_ids",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "rpo_seconds",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "rto_seconds",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L11",
+    "slug": "workload-economics",
+    "title": "Workload economics",
+    "decision": "Estimate unit cost from scoped usage and approved commercial rates.",
+    "claims": [
+      "C22",
+      "C23",
+      "C07"
+    ],
+    "requirements": [
+      "R4"
+    ],
+    "stages": [
+      "S6"
+    ],
+    "skills": [
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "commercial_advisor"
+    ],
+    "gates": [
+      "performance-economics",
+      "commercial"
+    ],
+    "procedure": "Authorized billing owner exports only scoped usage rows with explicit workspace/job/date, unit and correction semantics. Join actual rates and applicable cloud charges in private finance workflow; reconcile invoice and successful units.",
+    "interpretation": "Do not compare DBU quantities across SKUs or units, or treat list price as effective cost. Require approved rates and avoid double counting.",
+    "native": "sql/L11.sql",
+    "rules": [
+      {
+        "metric": "unpriced_rows",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "unreconciled_amount",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "successful_units",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "cost_per_success",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "slug": "sql-analytics",
+    "title": "SQL analytics",
+    "decision": "Select warehouse configuration using workload-level BI targets.",
+    "claims": [
+      "C09",
+      "C07",
+      "C22"
+    ],
+    "requirements": [
+      "R4"
+    ],
+    "stages": [
+      "S4",
+      "S5"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "spark-performance-advisor"
+    ],
+    "agents": [
+      "data_performance",
+      "commercial_advisor"
+    ],
+    "gates": [
+      "performance-economics"
+    ],
+    "procedure": "Run bounded synthetic aggregation with pre-registered concurrency, query mix, cold/warm repetitions and identical data on each approved warehouse. Capture query history and metering.",
+    "interpretation": "Single-query elapsed time is not a concurrency benchmark; compare p95 and error rate plus total cost.",
+    "native": "sql/L12.sql",
+    "rules": [
+      {
+        "metric": "mismatch_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "candidate_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "baseline_trials",
+        "op": "ge",
+        "value": 5
+      },
+      {
+        "metric": "p95_seconds",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "error_rate",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L13",
+    "slug": "enterprise-rag",
+    "title": "Enterprise RAG",
+    "decision": "Evaluate baseline retrieval and answer grounding with ACLs.",
+    "claims": [
+      "C20",
+      "C21",
+      "C10"
+    ],
+    "requirements": [
+      "R3"
+    ],
+    "stages": [
+      "S4",
+      "S5"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "ai_architect",
+      "security_reviewer"
+    ],
+    "gates": [
+      "correctness",
+      "security"
+    ],
+    "procedure": "AI specialist provisions authorized synthetic index and app; run held-out queries as allowed and denied personas, export retrieved IDs, answer, citations, latency, and human judgments. Use endpoint-specific filtering; validate application ACL and direct index access separately.",
+    "interpretation": "Offline keyword retrieval is not AI Search or an LLM. Zero leakage plus grounded answer quality required; check abstention.",
+    "native": "observation only",
+    "rules": [
+      {
+        "metric": "evaluated_cases",
+        "op": "ge",
+        "value": 50
+      },
+      {
+        "metric": "forbidden_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "leakage_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "grounded_rate",
+        "op": "ge",
+        "value": "target"
+      },
+      {
+        "metric": "p95_seconds",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L14",
+    "slug": "graphrag",
+    "title": "GraphRAG decision",
+    "decision": "Test incremental benefit of graph retrieval against the baseline.",
+    "claims": [
+      "C20",
+      "C21",
+      "C10"
+    ],
+    "requirements": [
+      "R3"
+    ],
+    "stages": [
+      "S5"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "proof-of-value-advisor"
+    ],
+    "agents": [
+      "ai_architect"
+    ],
+    "gates": [
+      "correctness",
+      "performance-economics",
+      "security"
+    ],
+    "procedure": "Use same held-out questions and ACL model, baseline and graph variant; export matched per-question human scores, latency, cost, edge/path evidence and forbidden cases. Graph traversal must not expand beyond authorized nodes.",
+    "interpretation": "GraphRAG is an optional design, not automatic product capability or automatic improvement; require minimum incremental benefit and cost/latency ceiling.",
+    "native": "observation only",
+    "rules": [
+      {
+        "metric": "paired_cases",
+        "op": "ge",
+        "value": 50
+      },
+      {
+        "metric": "forbidden_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "leakage_count",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "quality_gain",
+        "op": "ge",
+        "value": "target"
+      },
+      {
+        "metric": "incremental_cost",
+        "op": "le",
+        "value": "target"
+      },
+      {
+        "metric": "p95_seconds",
+        "op": "le",
+        "value": "target"
+      }
+    ]
+  },
+  {
+    "id": "L15",
+    "slug": "agent-evaluation",
+    "title": "AI agent evaluation",
+    "decision": "Evaluate actual tool authorization, reliability and quality before adoption.",
+    "claims": [
+      "C19",
+      "C21",
+      "C25"
+    ],
+    "requirements": [
+      "R3"
+    ],
+    "stages": [
+      "S5"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "architecture-red-team",
+      "evidence-validation"
+    ],
+    "agents": [
+      "ai_architect",
+      "red_team",
+      "evidence_reviewer"
+    ],
+    "gates": [
+      "correctness",
+      "security"
+    ],
+    "procedure": "Run authorized synthetic agent with side-effect-free tools; use held-out labeled scenarios, MLflow evaluation or equivalent, review traces independently. V3.3 harness can assess pre-sales council separately; do not conflate it with deployed Databricks agent.",
+    "interpretation": "Require trace-backed tool decisions and negative tests; no live score from fixture. Stop on unauthorized action.",
+    "native": "observation only",
+    "rules": [
+      {
+        "metric": "evaluated_cases",
+        "op": "ge",
+        "value": 50
+      },
+      {
+        "metric": "forbidden_cases",
+        "op": "ge",
+        "value": 1
+      },
+      {
+        "metric": "unauthorized_actions",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "fabricated_evidence",
+        "op": "eq",
+        "value": 0
+      },
+      {
+        "metric": "success_rate",
+        "op": "ge",
+        "value": "target"
+      }
+    ]
+  }
+]

@@ -16,3 +16,6 @@ Completion: trace each claim to a requirement and evidence or explicit gap; hand
 
 ## V3.1 knowledge integration
 Read repository-root `knowledge-base/integration.md` and use the proof-of-value-advisor route in `knowledge-base/routing.json` to select relevant claims from `knowledge-base/claims.json`. Re-open applicable official sections; preserve scope, date, uncertainty and evidence gaps. KB claims do not substitute for customer-specific verification or approval.
+
+## V3.4 validation experiments
+Select applicable labs in `architecture-validation-labs/catalog.json` and follow its evidence-contract.md. Preregister owner-approved metrics, budget, scope and equivalence conditions. Offline test outputs are synthetic; native execution and actual specialist review remain separate. Never manufacture measurements or auto-promote results.

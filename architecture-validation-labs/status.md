@@ -1,0 +1,3 @@
+# V3.4 execution status
+
+Fifteen lab guides, deterministic reference implementations, nine SQL starters, one bounded streaming/restart starter and normalized case calculators for five labs are authored. No authenticated Databricks environment, customer data, approved deployment or commercial rates were supplied. No live Databricks query, streaming run, access denial, network check, serving request, MLflow evaluation or cloud benchmark is claimed. V3.3 live Codex evaluation also remains pending. Offline fixture outputs are not Databricks measurements. Check GitHub Actions for actual CI result; no approval or policy change.

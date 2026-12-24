@@ -13,3 +13,6 @@ Read repository-root `presales-execution/operating-guide.md` and `presales-execu
 
 ## V3.3 handoff and runtime validation
 Use `evals/handoff-contract.md`, `evals/harness.py council-plan` (plan only) and `evals/README-v3.3.md`. When actually delegating, preserve role, requirement ID, scope, source claim, return trace, dissent and unknowns. Distinguish unavailable agent from observed delegation. Evaluation scores cannot satisfy production evidence gates.
+
+## V3.4 validation labs
+Map V3.2 PoV hypotheses to `architecture-validation-labs/integration.md` and use `runner.py plan LAB` to prepare specialist tasks. Require approved scope, budget and actual raw results; offline fixtures are not workspace evidence. Preserve existing gates and V3.3 evaluation distinction.

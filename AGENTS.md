@@ -17,3 +17,6 @@ For pre-sales tasks read `presales-execution/README.md`, `operating-guide.md` an
 
 ## V3.3 evaluation
 Use `python3 evals/harness.py check` and `council-plan` for deterministic planning and catalog checks. Read `evals/README-v3.3.md` and `handoff-contract.md` in that folder. Live runs require an authorized signed-in CLI, explicit model and case budget, public-only checkout and private outputs outside the repo. Never infer agent execution from its configuration or output self-report. Preserve traces, failed results and dissent; independent review is required for live scores. Never convert evaluation handoffs into customer evidence or approval.
+
+## V3.4 architecture validation
+Read `architecture-validation-labs/README.md`, `integration.md` and `evidence-contract.md` in that folder. Use `runner.py plan LAB` for a specialist task packet and `offline` for synthetic reference tests only. Native starters require an authorized isolated sandbox, scoped budget and real specialists. Record raw observations privately; `assess` checks reported metrics and file hashes, not truth or approval. Never promote fixture results or unreviewed observations into the dossier. No automatic cloud calls or teardown; preserve policy and reviewer gates.

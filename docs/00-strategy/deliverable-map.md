@@ -17,3 +17,5 @@ First module and assessment: ../01-learning-roadmap/first-practical-assessment.m
 V3.1 adds the [source-backed knowledge base](../../knowledge-base/README.md) with scoped claims and routing. Full vendor audit and live experiments remain open.
 
 V3.2 adds the [complete pre-sales playbook](../../presales-execution/README.md), worked fictional engagement and public procurement study library. Actual customer sign-off, full tender addenda review, live labs and agent runs remain open.
+
+V3.4 adds [15 architecture validation labs](../../architecture-validation-labs/README.md), offline fixtures, native starter procedures and observation evidence contracts. Actual workspace experiments and customer approvals remain open.
