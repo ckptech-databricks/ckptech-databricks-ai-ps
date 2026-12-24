@@ -1,0 +1,33 @@
+{
+  "status": "BLOCKED",
+  "errors": [
+    "Open blocking risk K1: OT isolation and residency unverified",
+    "Open blocking risk K2: No approved workload thresholds or financial baseline",
+    "R1/correctness: missing valid experiment evidence",
+    "R1/documentation: missing valid official-doc evidence",
+    "R1/performance-economics: missing valid experiment evidence",
+    "R1/performance-economics: missing valid commercial-record evidence",
+    "R1/reliability: missing valid experiment evidence",
+    "R1/requirements: missing valid human-review evidence",
+    "R2/correctness: missing valid experiment evidence",
+    "R2/reliability: missing valid experiment evidence",
+    "R2/security: missing valid experiment evidence",
+    "R2/security: missing valid human-review evidence",
+    "R3/correctness: missing valid experiment evidence",
+    "R3/documentation: missing valid official-doc evidence",
+    "R3/performance-economics: missing valid experiment evidence",
+    "R3/performance-economics: missing valid commercial-record evidence",
+    "R3/security: missing valid experiment evidence",
+    "R3/security: missing valid human-review evidence",
+    "R4/commercial: missing valid commercial-record evidence",
+    "R4/commercial: missing valid human-review evidence",
+    "R4/performance-economics: missing valid experiment evidence",
+    "R4/performance-economics: missing valid commercial-record evidence",
+    "R4/requirements: missing valid human-review evidence",
+    "Missing current principal architect approval attestation"
+  ],
+  "digest": "07b22fdd83aff4377297132d79b247b0c2530b4c710fa0c6bd8f7c62a87b4d96",
+  "coverage_count": 0,
+  "required_count": 21,
+  "notice": "Structural checks only. No verification of identity, truth, actual approval, or production readiness."
+}

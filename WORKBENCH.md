@@ -1,0 +1,32 @@
+# Databricks AI Pre-Sales Workbench v2
+
+Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
+
+## Skills
+- [AI-01 databricks-architecture-advisor](.agents/skills/databricks-architecture-advisor/SKILL.md)
+- [AI-02 spark-performance-advisor](.agents/skills/spark-performance-advisor/SKILL.md)
+- [AI-03 delta-optimization-advisor](.agents/skills/delta-optimization-advisor/SKILL.md)
+- [AI-04 cloud-deployment-advisor](.agents/skills/cloud-deployment-advisor/SKILL.md)
+- [AI-05 governance-security-advisor](.agents/skills/governance-security-advisor/SKILL.md)
+- [AI-06 finops-tco-advisor](.agents/skills/finops-tco-advisor/SKILL.md)
+- [AI-07 enterprise-ai-architect](.agents/skills/enterprise-ai-architect/SKILL.md)
+- [AI-08 customer-discovery-advisor](.agents/skills/customer-discovery-advisor/SKILL.md)
+- [AI-09 rfp-response-advisor](.agents/skills/rfp-response-advisor/SKILL.md)
+- [AI-10 proof-of-value-advisor](.agents/skills/proof-of-value-advisor/SKILL.md)
+- [AI-11 competitive-intelligence-advisor](.agents/skills/competitive-intelligence-advisor/SKILL.md)
+- [AI-12 architecture-red-team](.agents/skills/architecture-red-team/SKILL.md)
+- [AI-13 executive-communication-advisor](.agents/skills/executive-communication-advisor/SKILL.md)
+- [AI-14 migration-strategy-advisor](.agents/skills/migration-strategy-advisor/SKILL.md)
+- [Evidence validation](.agents/skills/evidence-validation/SKILL.md)
+- [Pre-sales orchestrator](.agents/skills/presales-orchestrator/SKILL.md)
+
+## Operations
+- [Specialist contracts](specialist-engineers/README.md)
+- [Evidence protocol](validation/README.md)
+- [Utility scenario](examples/utility/README.md)
+- [Runtime sources](orchestration/runtime-references.md)
+
+Skills and agent configs are authored, not installed into this chat. Subagent read-only behavior is instructed, not enforced independently of the parent sandbox. Live model evals, Databricks experiments and independent approvals are not executed. Local gate tests exercise synthetic data only.
+
+- [Local test report](validation/test-reports/README.md)
+- [Live skill evaluation plan](evals/README.md)

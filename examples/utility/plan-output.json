@@ -1,0 +1,164 @@
+{
+  "engagement": "utility-001",
+  "scope": "fictional; cloud, region, runtime and tier TBD; no live system",
+  "tags": [
+    "platform",
+    "data",
+    "ai",
+    "migration",
+    "competitive",
+    "rfp"
+  ],
+  "task_packets": [
+    {
+      "stage": "intake",
+      "skill": "customer-discovery-advisor",
+      "agent": "presales_advisor",
+      "output": "drafts/AI-08.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": []
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "databricks-architecture-advisor",
+      "agent": "platform_architect",
+      "output": "drafts/AI-01.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "cloud-deployment-advisor",
+      "agent": "platform_architect",
+      "output": "drafts/AI-04.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "governance-security-advisor",
+      "agent": "security_reviewer",
+      "output": "drafts/AI-05.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "spark-performance-advisor",
+      "agent": "data_performance",
+      "output": "drafts/AI-02.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "delta-optimization-advisor",
+      "agent": "data_performance",
+      "output": "drafts/AI-03.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "enterprise-ai-architect",
+      "agent": "ai_architect",
+      "output": "drafts/AI-07.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "migration-strategy-advisor",
+      "agent": "platform_architect",
+      "output": "drafts/AI-14.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "finops-tco-advisor",
+      "agent": "commercial_advisor",
+      "output": "drafts/AI-06.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "competitive-intelligence-advisor",
+      "agent": "commercial_advisor",
+      "output": "drafts/AI-11.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "rfp-response-advisor",
+      "agent": "presales_advisor",
+      "output": "drafts/AI-09.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "advisor-draft",
+      "skill": "proof-of-value-advisor",
+      "agent": "data_performance",
+      "output": "drafts/AI-10.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "AI-08 discovery"
+      ]
+    },
+    {
+      "stage": "challenge",
+      "skill": "architecture-red-team",
+      "agent": "red_team",
+      "output": "drafts/AI-12.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "all advisor drafts and available specialist evidence"
+      ]
+    },
+    {
+      "stage": "validation",
+      "skill": "evidence-validation",
+      "agent": "evidence_reviewer",
+      "output": "drafts/validation-report.md",
+      "mode": "read-only; real humans attest",
+      "depends_on": [
+        "red team",
+        "specialist evidence"
+      ]
+    },
+    {
+      "stage": "readout-draft",
+      "skill": "executive-communication-advisor",
+      "agent": "presales_advisor",
+      "output": "drafts/AI-13.md",
+      "mode": "read-only analysis; parent writes draft",
+      "depends_on": [
+        "red team and validation report"
+      ]
+    }
+  ],
+  "notice": "Plan only. No agents or tests executed. Obtain human specialist evidence before final validation."
+}

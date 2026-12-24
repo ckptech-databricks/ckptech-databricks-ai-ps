@@ -1,0 +1,2 @@
+# Test results
+Local Python 3.13: 19 unit tests passed. Fictional utility plan executed and validator returned exit 2 as expected. See `../../examples/utility/plan-output.json`, `../../examples/utility/validation-output.json` and `local-unittest.txt`. Tests exercise syntactic and structural rules; passing synthetic fixtures do not constitute human sign-off. CI workflow is authored but not run remotely. No Codex runtime invocation, real specialist review, Databricks experiments or live model skill evaluations were executed.

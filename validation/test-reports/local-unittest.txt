@@ -1,0 +1,24 @@
+test_agent_configs (test_workbench.WorkbenchTest.test_agent_configs) ... ok
+test_ai_only_evidence (test_workbench.WorkbenchTest.test_ai_only_evidence) ... ok
+test_complete_synthetic_records (test_workbench.WorkbenchTest.test_complete_synthetic_records) ... ok
+test_duplicate_evidence (test_workbench.WorkbenchTest.test_duplicate_evidence) ... ok
+test_failed_evidence (test_workbench.WorkbenchTest.test_failed_evidence) ... ok
+test_future_date (test_workbench.WorkbenchTest.test_future_date) ... ok
+test_gate_coverage (test_workbench.WorkbenchTest.test_gate_coverage) ... ok
+test_high_risk (test_workbench.WorkbenchTest.test_high_risk) ... ok
+test_missing_evidence (test_workbench.WorkbenchTest.test_missing_evidence) ... ok
+test_no_approval (test_workbench.WorkbenchTest.test_no_approval) ... ok
+test_path_escape (test_workbench.WorkbenchTest.test_path_escape) ... ok
+test_plan_routes (test_workbench.WorkbenchTest.test_plan_routes) ... ok
+test_scope_change (test_workbench.WorkbenchTest.test_scope_change) ... ok
+test_self_review (test_workbench.WorkbenchTest.test_self_review) ... ok
+test_skill_packages (test_workbench.WorkbenchTest.test_skill_packages) ... ok
+test_stale_approval (test_workbench.WorkbenchTest.test_stale_approval) ... ok
+test_tampered_artifact (test_workbench.WorkbenchTest.test_tampered_artifact) ... ok
+test_utility_is_blocked (test_workbench.WorkbenchTest.test_utility_is_blocked) ... ok
+test_wrong_role (test_workbench.WorkbenchTest.test_wrong_role) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.147s
+
+OK

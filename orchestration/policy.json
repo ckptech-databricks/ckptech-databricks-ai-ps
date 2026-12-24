@@ -1,0 +1,111 @@
+{
+  "gates": {
+    "requirements": {
+      "kinds": [
+        "human-review"
+      ],
+      "role": "business-owner"
+    },
+    "documentation": {
+      "kinds": [
+        "official-doc"
+      ],
+      "role": "architect"
+    },
+    "security": {
+      "kinds": [
+        "experiment",
+        "human-review"
+      ],
+      "role": "security-reviewer"
+    },
+    "correctness": {
+      "kinds": [
+        "experiment"
+      ],
+      "role": "data-engineer"
+    },
+    "performance-economics": {
+      "kinds": [
+        "experiment",
+        "commercial-record"
+      ],
+      "role": "finops-reviewer"
+    },
+    "reliability": {
+      "kinds": [
+        "experiment"
+      ],
+      "role": "sre-reviewer"
+    },
+    "commercial": {
+      "kinds": [
+        "commercial-record",
+        "human-review"
+      ],
+      "role": "commercial-owner"
+    }
+  },
+  "routes": {
+    "platform": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "data": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "ai": [
+      7,
+      5,
+      6,
+      10
+    ],
+    "migration": [
+      14,
+      1,
+      5,
+      6,
+      10
+    ],
+    "competitive": [
+      11,
+      6
+    ],
+    "rfp": [
+      9,
+      5,
+      6
+    ],
+    "discovery": [
+      8
+    ]
+  },
+  "skills": {
+    "1": "databricks-architecture-advisor",
+    "2": "spark-performance-advisor",
+    "3": "delta-optimization-advisor",
+    "4": "cloud-deployment-advisor",
+    "5": "governance-security-advisor",
+    "6": "finops-tco-advisor",
+    "7": "enterprise-ai-architect",
+    "8": "customer-discovery-advisor",
+    "9": "rfp-response-advisor",
+    "10": "proof-of-value-advisor",
+    "11": "competitive-intelligence-advisor",
+    "12": "architecture-red-team",
+    "13": "executive-communication-advisor",
+    "14": "migration-strategy-advisor"
+  },
+  "always": [
+    8,
+    12,
+    13
+  ],
+  "approval_role": "principal-architect"
+}

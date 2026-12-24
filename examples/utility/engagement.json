@@ -1,0 +1,71 @@
+{
+  "id": "utility-001",
+  "title": "Meridian Grid & Energy (fictional)",
+  "scope": "fictional; cloud, region, runtime and tier TBD; no live system",
+  "tags": [
+    "platform",
+    "data",
+    "ai",
+    "migration",
+    "competitive",
+    "rfp"
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Qualify grid telemetry freshness, event loss and peak load; targets not agreed",
+      "gates": [
+        "requirements",
+        "documentation",
+        "correctness",
+        "performance-economics",
+        "reliability"
+      ]
+    },
+    {
+      "id": "R2",
+      "text": "Read-only ETRM extracts with reconciliation and no OT write-back",
+      "gates": [
+        "security",
+        "correctness",
+        "reliability"
+      ]
+    },
+    {
+      "id": "R3",
+      "text": "Compare ACL-aware RAG with optional graph retrieval; validate denied access",
+      "gates": [
+        "documentation",
+        "security",
+        "correctness",
+        "performance-economics"
+      ]
+    },
+    {
+      "id": "R4",
+      "text": "Compare incumbent, Databricks, Snowflake and Fabric using equivalent workloads and approved cost assumptions",
+      "gates": [
+        "requirements",
+        "performance-economics",
+        "commercial"
+      ]
+    }
+  ],
+  "reviewers": [],
+  "risks": [
+    {
+      "id": "K1",
+      "severity": "high",
+      "status": "open",
+      "owner": "unassigned customer CISO",
+      "description": "OT isolation and residency unverified"
+    },
+    {
+      "id": "K2",
+      "severity": "high",
+      "status": "open",
+      "owner": "unassigned business owner",
+      "description": "No approved workload thresholds or financial baseline"
+    }
+  ]
+}

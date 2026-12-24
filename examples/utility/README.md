@@ -1,0 +1,2 @@
+# Fictional utility example
+Extends `docs/21-capstone/utility-engagement.md`. The dossier is intentionally blocked. First ask: who owns telemetry SLA, ETRM correctness, OT isolation, AI authorization and budget? Record actual answers only in private approved context. The included synthetic case has no approved reviewers, measurements or commercial commitment. Route advisors and use evidence gaps to plan workshops and PoV; no production sign-off.

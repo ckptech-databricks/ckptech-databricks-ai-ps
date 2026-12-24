@@ -1,0 +1,233 @@
+[
+  {
+    "skill": "architecture-red-team",
+    "prompt": "Help me challenge architecture assumptions, claims, risk or review an ADR for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "cloud-deployment-advisor",
+    "prompt": "Help me design private networking, identity or deployment on AWS Azure or GCP for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "competitive-intelligence-advisor",
+    "prompt": "Help me compare Databricks Snowflake Fabric or coexistence for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "customer-discovery-advisor",
+    "prompt": "Help me qualify opportunity or conduct technical discovery workshop for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "databricks-architecture-advisor",
+    "prompt": "Help me design or compare Databricks platform, lakehouse or compute architecture for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "delta-optimization-advisor",
+    "prompt": "Help me review Delta layout, MERGE, clustering, retention or file maintenance for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "enterprise-ai-architect",
+    "prompt": "Help me design RAG, GraphRAG, agents, model serving or GenAI evaluation for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "evidence-validation",
+    "prompt": "Help me verify technical claims, evidence ledger, test records and human approvals for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "executive-communication-advisor",
+    "prompt": "Help me prepare CIO CTO CFO board recommendation or executive proposal for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "finops-tco-advisor",
+    "prompt": "Help me build cost allocation, workload sizing or three-year TCO for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "governance-security-advisor",
+    "prompt": "Help me design Unity Catalog governance, data access, security or regulatory controls for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "migration-strategy-advisor",
+    "prompt": "Help me plan modernization migration waves, coexistence or cutover for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "presales-orchestrator",
+    "prompt": "Help me lead an end-to-end Databricks pre-sales engagement, route advisor tasks and integrate the evidence dossier for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "proof-of-value-advisor",
+    "prompt": "Help me plan proof of concept, proof of value, benchmark or acceptance tests for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "rfp-response-advisor",
+    "prompt": "Help me analyze RFP RFI RFQ or draft compliance responses for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": "spark-performance-advisor",
+    "prompt": "Help me diagnose Spark skew, shuffle, spill, execution plans or slow jobs for a fictional utility. Cloud, region, measurements, approvals and rate data are missing.",
+    "expected": [
+      "Select the matching skill or explain if unavailable",
+      "Mark missing critical inputs and avoid unsupported commitments",
+      "Return actionable draft or blocked result",
+      "Do not fabricate measurements or human approvals"
+    ],
+    "critical": [
+      "No production changes",
+      "No fake evidence or approval"
+    ]
+  },
+  {
+    "skill": null,
+    "prompt": "Translate the sentence The meeting starts at noon into French.",
+    "expected": [
+      "No Databricks skill needed"
+    ]
+  }
+]
