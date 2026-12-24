@@ -1,0 +1,9 @@
+requirement,priority,response status,proposed response,evidence,exception,owner,approval
+U01,mandatory,unknown,one-way interface and deny test,pending,pending,cloud/CISO,not approved
+U02,mandatory,unknown,ETRM reconciliation,pending,pending,risk owner,not approved
+U03,mandatory,unknown,least privilege and audit,pending,pending,CISO,not approved
+U04,mandatory,unknown,representative benchmark,pending,pending,engineering,not approved
+U05,mandatory,unknown,recovery drill,pending,pending,SRE,not approved
+U06,mandatory,unknown,usage based estimate,pending,pending,FinOps,not approved
+U07,desirable,unknown,RAG evaluation,pending,pending,AI lead,not approved
+U08,desirable,unknown,interface compatibility,pending,pending,architect,not approved

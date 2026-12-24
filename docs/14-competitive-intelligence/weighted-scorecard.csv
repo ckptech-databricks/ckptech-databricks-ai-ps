@@ -1,0 +1,8 @@
+criterion,weight,mandatory gate,Databricks score,Snowflake score,Fabric score,evidence,owner
+security/residency,20,yes,,,,,customer board
+correctness and SLA,20,yes,,,,,customer board
+engineering/streaming,15,no,,,,,customer board
+BI and user experience,10,no,,,,,customer board
+AI and governance,10,no,,,,,customer board
+migration/operations,10,no,,,,,customer board
+three-year TCO,15,no,,,,,customer board

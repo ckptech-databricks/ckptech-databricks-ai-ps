@@ -1,0 +1,7 @@
+id,gap,severity,impact,owner,next evidence,status
+G01,Learner baseline unknown,high,targets not assessed,learner/mentor,unassisted and assisted baseline,open
+G02,No customer cloud/region/tier,high,feature scope and security unknown,customer architect,approved deployment context,open
+G03,No measured workloads or rates,high,no TCO or performance claim,FinOps/engineering,actual consumption and test data,open
+G04,No executed Databricks labs,high,designs conceptual,learner/specialist,sandbox logs and results,open
+G05,No authenticated public RFP confirmed,medium,synthetic examples only,SA,public tender and usage permission,open
+G06,GitHub push permission absent,high,repository not uploaded,repository admin,grant write or authenticated local push,open

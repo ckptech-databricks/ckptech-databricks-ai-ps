@@ -1,0 +1,23 @@
+# Architecture catalog — 20 conceptual designs
+All diagrams are editable Mermaid and require deployment validation.
+
+- [ARCH-01: Enterprise Databricks platform](./docs/04-reference-architectures/ARCH-01.md)
+- [ARCH-02: Secure cloud and private networking](./docs/04-reference-architectures/ARCH-02.md)
+- [ARCH-03: Enterprise lakehouse](./docs/04-reference-architectures/ARCH-03.md)
+- [ARCH-04: Enterprise data mesh](./docs/04-reference-architectures/ARCH-04.md)
+- [ARCH-05: Batch streaming and CDC](./docs/04-reference-architectures/ARCH-05.md)
+- [ARCH-06: Spark execution and performance](./docs/04-reference-architectures/ARCH-06.md)
+- [ARCH-07: Delta Lake storage](./docs/04-reference-architectures/ARCH-07.md)
+- [ARCH-08: Unity Catalog governance](./docs/04-reference-architectures/ARCH-08.md)
+- [ARCH-09: Compute and FinOps](./docs/04-reference-architectures/ARCH-09.md)
+- [ARCH-10: DevOps and DataOps](./docs/04-reference-architectures/ARCH-10.md)
+- [ARCH-11: High availability and DR](./docs/04-reference-architectures/ARCH-11.md)
+- [ARCH-12: Enterprise AI and GenAI](./docs/04-reference-architectures/ARCH-12.md)
+- [ARCH-13: RAG and agentic AI](./docs/04-reference-architectures/ARCH-13.md)
+- [ARCH-14: Legacy platform migration](./docs/04-reference-architectures/ARCH-14.md)
+- [ARCH-15: Databricks and Snowflake coexistence](./docs/04-reference-architectures/ARCH-15.md)
+- [ARCH-16: Databricks and Fabric coexistence](./docs/04-reference-architectures/ARCH-16.md)
+- [ARCH-17: Enterprise platform observability](./docs/04-reference-architectures/ARCH-17.md)
+- [ARCH-18: Multi-domain enterprise data](./docs/04-reference-architectures/ARCH-18.md)
+- [ARCH-19: Regulated enterprise data and AI](./docs/04-reference-architectures/ARCH-19.md)
+- [ARCH-20: End-to-end customer pre-sales](./docs/04-reference-architectures/ARCH-20.md)

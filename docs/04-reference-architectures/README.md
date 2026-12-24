@@ -1,0 +1,23 @@
+# Architecture catalog — 20 conceptual designs
+All diagrams are editable Mermaid and require deployment validation.
+
+- [ARCH-01: Enterprise Databricks platform](ARCH-01.md)
+- [ARCH-02: Secure cloud and private networking](ARCH-02.md)
+- [ARCH-03: Enterprise lakehouse](ARCH-03.md)
+- [ARCH-04: Enterprise data mesh](ARCH-04.md)
+- [ARCH-05: Batch streaming and CDC](ARCH-05.md)
+- [ARCH-06: Spark execution and performance](ARCH-06.md)
+- [ARCH-07: Delta Lake storage](ARCH-07.md)
+- [ARCH-08: Unity Catalog governance](ARCH-08.md)
+- [ARCH-09: Compute and FinOps](ARCH-09.md)
+- [ARCH-10: DevOps and DataOps](ARCH-10.md)
+- [ARCH-11: High availability and DR](ARCH-11.md)
+- [ARCH-12: Enterprise AI and GenAI](ARCH-12.md)
+- [ARCH-13: RAG and agentic AI](ARCH-13.md)
+- [ARCH-14: Legacy platform migration](ARCH-14.md)
+- [ARCH-15: Databricks and Snowflake coexistence](ARCH-15.md)
+- [ARCH-16: Databricks and Fabric coexistence](ARCH-16.md)
+- [ARCH-17: Enterprise platform observability](ARCH-17.md)
+- [ARCH-18: Multi-domain enterprise data](ARCH-18.md)
+- [ARCH-19: Regulated enterprise data and AI](ARCH-19.md)
+- [ARCH-20: End-to-end customer pre-sales](ARCH-20.md)

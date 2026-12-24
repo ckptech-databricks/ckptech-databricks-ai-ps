@@ -1,0 +1,4 @@
+id,requirement,mandatory,source,owner,metric,baseline,target,evidence,status
+REQ-01,No write-back to OT,yes,fictional utility,CISO,write attempts denied,,,,unverified
+REQ-02,ETRM totals reconcile,yes,fictional utility,risk owner,difference,,,,unverified
+REQ-03,Grid data freshness,yes,fictional utility,operations,p95 lag,,,,unverified

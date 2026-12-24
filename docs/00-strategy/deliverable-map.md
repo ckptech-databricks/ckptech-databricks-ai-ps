@@ -1,0 +1,15 @@
+# Master prompt coverage
+| Deliverable | Artifact |
+|---|---|
+| 1 role analysis | role-and-operating-model.md |
+| 2 traditional vs AI gap | role-and-operating-model.md |
+| 3 responsibility matrix | ../02-competency-framework/competency-matrix.csv |
+| 4 roadmap | ../01-learning-roadmap/README.md |
+| 5 AI and context | ../15-ai-expert-prompts/README.md, ../16-context-engineering/ |
+| 6 architecture library | ../04-reference-architectures/README.md |
+| 7 pre-sales | ../10-customer-discovery/ through ../13-proof-of-value/, ../20-executive-communication/ |
+| 8 competitive | ../14-competitive-intelligence/platform-evaluation.md |
+| 9 tracker and baseline | ../02-competency-framework/assessment.md and tracker.csv |
+| 10 capstone | ../21-capstone/utility-engagement.md |
+
+First module and assessment: ../01-learning-roadmap/first-practical-assessment.md. Initial release is a reusable foundation, not exhaustive engineering specifications. Full vendor-specific feature audit, verified RFP procurement examples, actual assessment answers and executed platform experiments remain open. Original prompt not copied to public-target package; outputs are derived from it.

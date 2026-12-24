@@ -1,0 +1,10 @@
+platform,scenario,currency,year1_compute,year1_separate_infra,year1_storage_network,year1_operations_support,year1_ai_other,migration_dualrun,annual_growth,year1_successful_workloads
+Databricks,low,USD,80000,16000,15000,40000,10000,60000,0.05,12000
+Databricks,base,USD,100000,20000,15000,40000,10000,60000,0.1,12000
+Databricks,high,USD,130000,26000,15000,40000,10000,60000,0.2,12000
+Snowflake,low,USD,80000,16000,15000,40000,10000,60000,0.05,12000
+Snowflake,base,USD,100000,20000,15000,40000,10000,60000,0.1,12000
+Snowflake,high,USD,130000,26000,15000,40000,10000,60000,0.2,12000
+Fabric,low,USD,80000,16000,15000,40000,10000,60000,0.05,12000
+Fabric,base,USD,100000,20000,15000,40000,10000,60000,0.1,12000
+Fabric,high,USD,130000,26000,15000,40000,10000,60000,0.2,12000

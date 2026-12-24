@@ -1,0 +1,7 @@
+test_id,hypothesis,baseline,target,configuration,run_id,actual,units,cost,evidence,status,reviewer
+telemetry,,,,,,,,,,not executed,
+reconciliation,,,,,,,,,,not executed,
+authorization,,,,,,,,,,not executed,
+rag,,,,,,,,,,not executed,
+cost,,,,,,,,,,not executed,
+recovery,,,,,,,,,,not executed,
