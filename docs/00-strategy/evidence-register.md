@@ -34,3 +34,6 @@ Search results retrieved 2026-12-24; not an exhaustive product audit. AWS pages 
 - [ML official navigation](https://mlflow.org/docs/latest/) (verify exact page and applicability before use)
 
 Claim record: ID | claim | source URL and section | checked date | cloud/region/tier/runtime | GA/preview | experiment ID | reviewer | status. Never promote a navigation link to proof without reading its relevant section. No measured customer outcomes or prices in this repository.
+
+## V3.1 reviewed baseline (2026-12-25)
+See [official source register](../../knowledge-base/source-register.md) and [claim registry](../../knowledge-base/claims.json) for 22 scoped official pages and 25 documented claims. Earlier entries are historical navigation. Customer applicability, effective prices and independent validation remain open.

@@ -1,0 +1,333 @@
+[
+  {
+    "id": "C01",
+    "domain": "platform",
+    "claim": "Accounts, workspaces and regional metastores organize AWS deployments; control and compute planes have distinct roles.",
+    "sources": [
+      "S01"
+    ],
+    "decision": "Choose workspace isolation and governance boundaries.",
+    "context": "Region, identity, ownership, residency.",
+    "evidence": "Draw planes and storage boundaries; verify cross-workspace access.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C02",
+    "domain": "platform",
+    "claim": "The architecture framework has seven pillars including governance and interoperability.",
+    "sources": [
+      "S02"
+    ],
+    "decision": "Use pillars for ADR review.",
+    "context": "SLOs, privacy, operations.",
+    "evidence": "Owner review per pillar.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C03",
+    "domain": "platform",
+    "claim": "Medallion is a documented lakehouse pattern.",
+    "sources": [
+      "S21"
+    ],
+    "decision": "Choose layers based on quality and reuse rather than mandate.",
+    "context": "Replay, retention, consumers.",
+    "evidence": "Reconciliation and failure recovery.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C04",
+    "domain": "cloud-deployment",
+    "claim": "AWS examples include S3, Kinesis and DMS; Azure uses ADLS Gen2, Event Hubs and Data Factory; GCP uses Cloud Storage, Pub/Sub and Datastream.",
+    "sources": [
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "decision": "Map cloud-native services; do not infer parity.",
+    "context": "Region, contracts, network.",
+    "evidence": "Test actual connectors and permissions.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C05",
+    "domain": "cloud-deployment",
+    "claim": "AWS feature availability differs by region; designated services use separate geography rules.",
+    "sources": [
+      "S19"
+    ],
+    "decision": "Check feature support and residency separately.",
+    "context": "Region, tier, feature, processing geography.",
+    "evidence": "Record applicable table row and residency terms.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C06",
+    "domain": "cloud-deployment",
+    "claim": "Azure architecture guidance covers platform planes and lakehouse concepts.",
+    "sources": [
+      "S22"
+    ],
+    "decision": "Use cloud-specific docs for Azure decisions.",
+    "context": "Tenant, subscription, region, identity.",
+    "evidence": "Verify exact Azure feature/deployment sections.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C07",
+    "domain": "compute-sql",
+    "claim": "AWS compute overview distinguishes serverless, classic and SQL warehouses.",
+    "sources": [
+      "S03"
+    ],
+    "decision": "Classify workload; compare operational control and economics.",
+    "context": "Concurrency, SLA, libraries, network.",
+    "evidence": "Benchmark equal workloads.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C08",
+    "domain": "compute-sql",
+    "claim": "AWS serverless notebooks/jobs support Spark Connect rather than RDD APIs; R is unsupported.",
+    "sources": [
+      "S04"
+    ],
+    "decision": "Check code compatibility before serverless migration.",
+    "context": "RDDs, R, UDFs, dependencies, storage.",
+    "evidence": "Run compatibility and output parity tests.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C09",
+    "domain": "compute-sql",
+    "claim": "SQL warehouses have serverless and classic options.",
+    "sources": [
+      "S03"
+    ],
+    "decision": "Evaluate BI-specific compute.",
+    "context": "Query mix, concurrency, startup SLA.",
+    "evidence": "Collect p95 and cost at equal workload.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C10",
+    "domain": "governance-security",
+    "claim": "Unity Catalog uses catalog/schema/object namespace; managed tables and volumes include storage lifecycle management, unlike external assets.",
+    "sources": [
+      "S05"
+    ],
+    "decision": "Choose ownership and storage lifecycle.",
+    "context": "Groups, ownership, locations, retention.",
+    "evidence": "Test allow/deny including direct storage paths.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C11",
+    "domain": "governance-security",
+    "claim": "AWS networking distinguishes user ingress, control-to-classic compute and serverless-to-resource paths.",
+    "sources": [
+      "S12"
+    ],
+    "decision": "Secure each path independently.",
+    "context": "DNS, routes, egress, firewall.",
+    "evidence": "Test allowed and denied traffic.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C12",
+    "domain": "governance-security",
+    "claim": "Unity Catalog documentation covers access control, lineage and auditing.",
+    "sources": [
+      "S05"
+    ],
+    "decision": "Design governance operating model.",
+    "context": "Audit retention, lineage coverage, external access.",
+    "evidence": "Verify real audit events and exceptions.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C13",
+    "domain": "delta-spark",
+    "claim": "Liquid clustering is a layout alternative to partitioning and ZORDER; AWS docs identify GA for Delta from DBR 15.4 LTS.",
+    "sources": [
+      "S06"
+    ],
+    "decision": "Compare layout choices under changing queries.",
+    "context": "Runtime, protocol, clients, filters.",
+    "evidence": "Benchmark scan/write/maintenance with equal results.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C14",
+    "domain": "delta-spark",
+    "claim": "Delta MERGE supports insert, update and delete.",
+    "sources": [
+      "S07"
+    ],
+    "decision": "Specify keys, replay and late updates.",
+    "context": "Uniqueness, ordering, deletes, evolution.",
+    "evidence": "Replay duplicates and reconcile target.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C15",
+    "domain": "delta-spark",
+    "claim": "AQE can change join strategy, consolidate shuffle partitions and handle skew at runtime.",
+    "sources": [
+      "S08"
+    ],
+    "decision": "Require diagnostics before resizing.",
+    "context": "Plan, skew, spill, task distribution.",
+    "evidence": "Compare executed plans and stage metrics.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C16",
+    "domain": "ingestion-migration",
+    "claim": "Lakeflow pipelines use Spark Declarative Pipelines and add CDC, expectations and event logging.",
+    "sources": [
+      "S09"
+    ],
+    "decision": "Compare declarative and existing orchestration.",
+    "context": "CDC semantics, checkpoints, schema drift.",
+    "evidence": "Test restart, replay and late events.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C17",
+    "domain": "ingestion-migration",
+    "claim": "AWS and GCP reference guides distinguish ingestion from federation and query pushdown.",
+    "sources": [
+      "S13",
+      "S14"
+    ],
+    "decision": "Consider coexistence before copying data.",
+    "context": "Source load, network, access, egress.",
+    "evidence": "Measure source impact and parity.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C18",
+    "domain": "ingestion-migration",
+    "claim": "Reference architectures span sources through consumption; they do not establish a cutover SLA.",
+    "sources": [
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "decision": "Plan pilot, dual run, rollback.",
+    "context": "Dependencies, downtime, reconciliation.",
+    "evidence": "Acceptance and rollback rehearsal.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C19",
+    "domain": "enterprise-ai",
+    "claim": "AWS describes Agent Bricks as a developer platform for custom agent deployment and operation.",
+    "sources": [
+      "S16"
+    ],
+    "decision": "Compare coded agents with simpler workflows.",
+    "context": "Model, tool permissions, isolation, region.",
+    "evidence": "Test authorization, failure handling, traces.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C20",
+    "domain": "enterprise-ai",
+    "claim": "AI Search supports vector and hybrid retrieval; reviewed page labels full-text keyword search and retrieval quality evaluation Beta.",
+    "sources": [
+      "S17"
+    ],
+    "decision": "Start with baseline retrieval; do not assume GraphRAG is necessary or a managed feature.",
+    "context": "ACLs, corpus, refresh, query types.",
+    "evidence": "Compare baseline vs graph retrieval; denial tests.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C21",
+    "domain": "enterprise-ai",
+    "claim": "MLflow GenAI evaluation uses datasets and scorers to compare versions.",
+    "sources": [
+      "S18"
+    ],
+    "decision": "Define evaluation gates before model selection.",
+    "context": "Ground truth, safety, cost, latency.",
+    "evidence": "Version dataset, scores and failures; human calibration.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C22",
+    "domain": "finops-commercial",
+    "claim": "AWS system.billing.usage provides account usage records with documented access and delivery timing.",
+    "sources": [
+      "S10"
+    ],
+    "decision": "Combine usage with commercial and cloud charges.",
+    "context": "SKU, unit, attribution, corrections, contract.",
+    "evidence": "Reconcile invoice and workload outputs.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C23",
+    "domain": "finops-commercial",
+    "claim": "Databricks publishes pay-as-you-go and committed-use pricing approaches.",
+    "sources": [
+      "S11"
+    ],
+    "decision": "Request scoped quote; list price is not effective price.",
+    "context": "Cloud, region, SKU, storage, network, currency.",
+    "evidence": "Equal-workload comparisons with signed inputs.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C24",
+    "domain": "limitations-lifecycle",
+    "claim": "Runtime, platform and product release notes are published separately.",
+    "sources": [
+      "S20"
+    ],
+    "decision": "Recheck support and release maturity.",
+    "context": "Runtime, SKU, region, preview terms.",
+    "evidence": "Record exact release section and support terms.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  },
+  {
+    "id": "C25",
+    "domain": "limitations-lifecycle",
+    "claim": "AWS serverless limitations and regional support are separately documented.",
+    "sources": [
+      "S04",
+      "S19"
+    ],
+    "decision": "Treat unknown availability as blocking.",
+    "context": "Cloud, region, tier, runtime, feature.",
+    "evidence": "Applicable documentation and tests.",
+    "status": "documented-scope-only",
+    "customer_applicability": "unverified"
+  }
+]

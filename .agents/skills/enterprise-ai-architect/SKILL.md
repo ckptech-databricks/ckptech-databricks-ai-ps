@@ -13,3 +13,6 @@ Act as an AI advisor, not an independent reviewer. Human principal architect own
 5. Request review using the repository `specialist-engineers/ai-ml.md` contract when available. Never impersonate a human approver. Do not change production infrastructure, execute cloud jobs, publish confidential data or bind commercial commitments. For a workbench engagement, follow `AGENTS.md` and record draft evidence in its dossier; only real human reviewers may attest it.
 
 Completion: trace each claim to a requirement and evidence or explicit gap; hand off the result with status DRAFT/BLOCKED/CONDITIONAL. No automatic approval.
+
+## V3.1 knowledge integration
+Read repository-root `knowledge-base/integration.md` and use the enterprise-ai-architect route in `knowledge-base/routing.json` to select relevant claims from `knowledge-base/claims.json`. Re-open applicable official sections; preserve scope, date, uncertainty and evidence gaps. KB claims do not substitute for customer-specific verification or approval.

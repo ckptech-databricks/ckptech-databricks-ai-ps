@@ -13,3 +13,5 @@
 | 10 capstone | ../21-capstone/utility-engagement.md |
 
 First module and assessment: ../01-learning-roadmap/first-practical-assessment.md. Initial release is a reusable foundation, not exhaustive engineering specifications. Full vendor-specific feature audit, verified RFP procurement examples, actual assessment answers and executed platform experiments remain open. Original prompt not copied to public-target package; outputs are derived from it.
+
+V3.1 adds the [source-backed knowledge base](../../knowledge-base/README.md) with scoped claims and routing. Full vendor audit and live experiments remain open.

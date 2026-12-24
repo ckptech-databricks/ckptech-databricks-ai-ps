@@ -4,4 +4,8 @@ G02,No customer cloud/region/tier,high,feature scope and security unknown,custom
 G03,No measured workloads or rates,high,no TCO or performance claim,FinOps/engineering,actual consumption and test data,open
 G04,No executed Databricks labs,high,designs conceptual,learner/specialist,sandbox logs and results,open
 G05,No authenticated public RFP confirmed,medium,synthetic examples only,SA,public tender and usage permission,open
-G06,GitHub push permission absent,high,repository not uploaded,repository admin,grant write or authenticated local push,open
+G06,GitHub write access verified,low,repository published,repository admin,verified main commit 1bb90a5 and prior 139-file delta,closed
+G07,Live model and subagent evaluations not executed,high,AI execution unverified,principal architect,recorded live eval runs,open
+G08,Full feature and region parity audit incomplete,high,customer applicability unverified,platform architect,scoped feature and region checks,open
+G09,Remote CI run not confirmed,medium,remote tests unverified,repository admin,successful workflow run,open
+G10,V2 byte equivalence not verified,medium,transmitted artifacts not independently matched,repository admin,compare original ZIP hashes,open

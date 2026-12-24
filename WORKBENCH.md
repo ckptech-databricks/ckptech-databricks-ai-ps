@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench v2
+# Databricks AI Pre-Sales Workbench V3.1
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -19,6 +19,13 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [AI-14 migration-strategy-advisor](.agents/skills/migration-strategy-advisor/SKILL.md)
 - [Evidence validation](.agents/skills/evidence-validation/SKILL.md)
 - [Pre-sales orchestrator](.agents/skills/presales-orchestrator/SKILL.md)
+
+- [Minimal architecture visuals](.agents/skills/minimal-architecture-visuals/SKILL.md)
+
+## Knowledge base
+- [Enterprise Databricks Knowledge Base](knowledge-base/README.md)
+- [Source register](knowledge-base/source-register.md)
+- [Skill and agent routing](knowledge-base/integration.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

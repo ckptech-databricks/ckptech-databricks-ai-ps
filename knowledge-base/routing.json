@@ -1,0 +1,141 @@
+{
+  "skills": {
+    "databricks-architecture-advisor": [
+      "platform",
+      "cloud-deployment",
+      "compute-sql",
+      "limitations-lifecycle"
+    ],
+    "spark-performance-advisor": [
+      "delta-spark",
+      "compute-sql"
+    ],
+    "delta-optimization-advisor": [
+      "delta-spark",
+      "ingestion-migration"
+    ],
+    "cloud-deployment-advisor": [
+      "cloud-deployment",
+      "governance-security",
+      "limitations-lifecycle"
+    ],
+    "governance-security-advisor": [
+      "governance-security",
+      "cloud-deployment",
+      "limitations-lifecycle"
+    ],
+    "finops-tco-advisor": [
+      "finops-commercial",
+      "compute-sql"
+    ],
+    "enterprise-ai-architect": [
+      "enterprise-ai",
+      "governance-security",
+      "finops-commercial"
+    ],
+    "customer-discovery-advisor": [
+      "platform",
+      "cloud-deployment",
+      "limitations-lifecycle"
+    ],
+    "rfp-response-advisor": [
+      "limitations-lifecycle",
+      "governance-security",
+      "finops-commercial"
+    ],
+    "proof-of-value-advisor": [
+      "compute-sql",
+      "delta-spark",
+      "ingestion-migration",
+      "enterprise-ai",
+      "finops-commercial"
+    ],
+    "competitive-intelligence-advisor": [
+      "platform",
+      "compute-sql",
+      "finops-commercial",
+      "limitations-lifecycle"
+    ],
+    "architecture-red-team": [
+      "platform",
+      "governance-security",
+      "limitations-lifecycle"
+    ],
+    "executive-communication-advisor": [
+      "platform",
+      "finops-commercial",
+      "limitations-lifecycle"
+    ],
+    "migration-strategy-advisor": [
+      "ingestion-migration",
+      "delta-spark",
+      "cloud-deployment"
+    ],
+    "evidence-validation": [
+      "limitations-lifecycle"
+    ],
+    "presales-orchestrator": [
+      "platform",
+      "cloud-deployment",
+      "compute-sql",
+      "governance-security",
+      "delta-spark",
+      "ingestion-migration",
+      "enterprise-ai",
+      "finops-commercial",
+      "limitations-lifecycle"
+    ],
+    "minimal-architecture-visuals": [
+      "platform",
+      "cloud-deployment",
+      "governance-security"
+    ]
+  },
+  "agents": {
+    "platform_architect": [
+      "platform",
+      "cloud-deployment",
+      "compute-sql",
+      "ingestion-migration"
+    ],
+    "data_performance": [
+      "delta-spark",
+      "compute-sql",
+      "ingestion-migration"
+    ],
+    "security_reviewer": [
+      "governance-security",
+      "cloud-deployment",
+      "limitations-lifecycle"
+    ],
+    "ai_architect": [
+      "enterprise-ai",
+      "governance-security"
+    ],
+    "commercial_advisor": [
+      "finops-commercial",
+      "compute-sql"
+    ],
+    "presales_advisor": [
+      "platform",
+      "finops-commercial",
+      "limitations-lifecycle"
+    ],
+    "red_team": [
+      "limitations-lifecycle",
+      "governance-security",
+      "platform"
+    ],
+    "evidence_reviewer": [
+      "platform",
+      "cloud-deployment",
+      "compute-sql",
+      "governance-security",
+      "delta-spark",
+      "ingestion-migration",
+      "enterprise-ai",
+      "finops-commercial",
+      "limitations-lifecycle"
+    ]
+  }
+}

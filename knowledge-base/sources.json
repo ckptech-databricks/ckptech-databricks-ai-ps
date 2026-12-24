@@ -1,0 +1,200 @@
+[
+  {
+    "id": "S01",
+    "url": "https://docs.databricks.com/aws/en/getting-started/high-level-architecture",
+    "scope": "AWS",
+    "section": "Databricks objects; Workspace architecture",
+    "publisher_updated": "2026-12-22",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S02",
+    "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/well-architected",
+    "scope": "AWS",
+    "section": "Pillars shared with cloud frameworks; Databricks-specific pillars",
+    "publisher_updated": "2026-10-29",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S03",
+    "url": "https://docs.databricks.com/aws/en/compute/",
+    "scope": "AWS",
+    "section": "Serverless compute; Classic compute; SQL warehouses",
+    "publisher_updated": "2026-11-05",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S04",
+    "url": "https://docs.databricks.com/aws/en/compute/serverless/limitations",
+    "scope": "AWS",
+    "section": "Language and API support; Data access and storage",
+    "publisher_updated": "2026-11-23",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S05",
+    "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/",
+    "scope": "AWS",
+    "section": "The Unity Catalog object model",
+    "publisher_updated": "2026-12-13",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S06",
+    "url": "https://docs.databricks.com/aws/en/tables/clustering",
+    "scope": "AWS",
+    "section": "Introduction; When to use liquid clustering",
+    "publisher_updated": "2026-12-17",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S07",
+    "url": "https://docs.databricks.com/aws/en/delta/merge",
+    "scope": "AWS",
+    "section": "Introduction",
+    "publisher_updated": "2026-12-23",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S08",
+    "url": "https://docs.databricks.com/aws/en/optimizations/aqe",
+    "scope": "AWS",
+    "section": "Capabilities",
+    "publisher_updated": "2026-10-12",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S09",
+    "url": "https://docs.databricks.com/aws/en/ldp/concepts/spark-declarative-pipelines",
+    "scope": "AWS",
+    "section": "What is Spark Declarative Pipelines?; How do Lakeflow pipelines extend SDP?",
+    "publisher_updated": "2026-10-09",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S10",
+    "url": "https://docs.databricks.com/aws/en/admin/system-tables/billing",
+    "scope": "AWS",
+    "section": "Introduction; Record availability; Access",
+    "publisher_updated": "2026-12-23",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S11",
+    "url": "https://www.databricks.com/product/pricing",
+    "scope": "Multi-cloud marketing",
+    "section": "How does Databricks pricing work?",
+    "publisher_updated": null,
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S12",
+    "url": "https://docs.databricks.com/aws/en/security/network/",
+    "scope": "AWS",
+    "section": "How Databricks networking fits together",
+    "publisher_updated": "2026-12-14",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S13",
+    "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reference",
+    "scope": "AWS",
+    "section": "Introduction; Organization of the reference architectures",
+    "publisher_updated": "2026-12-04",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S14",
+    "url": "https://docs.databricks.com/gcp/en/lakehouse-architecture/reference",
+    "scope": "GCP",
+    "section": "Introduction; Organization of the reference architectures",
+    "publisher_updated": "2026-12-04",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S15",
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/reference",
+    "scope": "Azure",
+    "section": "In this article; Azure-specific services",
+    "publisher_updated": null,
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S16",
+    "url": "https://docs.databricks.com/aws/en/agents/concepts",
+    "scope": "AWS",
+    "section": "Introduction; How Agent Bricks relates to other Databricks offerings",
+    "publisher_updated": "2026-12-15",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S17",
+    "url": "https://docs.databricks.com/aws/en/ai-search/ai-search",
+    "scope": "AWS",
+    "section": "Introduction",
+    "publisher_updated": "2026-12-22",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S18",
+    "url": "https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/concepts/eval-harness",
+    "scope": "AWS",
+    "section": "Introduction; When to use; Quick reference",
+    "publisher_updated": "2026-10-09",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S19",
+    "url": "https://docs.databricks.com/aws/en/resources/feature-region-support",
+    "scope": "AWS",
+    "section": "Introduction; Security features availability",
+    "publisher_updated": "2026-12-23",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S20",
+    "url": "https://docs.databricks.com/aws/en/release-notes/",
+    "scope": "AWS",
+    "section": "Runtime release notes; platform release notes",
+    "publisher_updated": "2026-12-01",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S21",
+    "url": "https://docs.databricks.com/aws/en/getting-started/architecture",
+    "scope": "AWS",
+    "section": "Architecture overviews; Lakehouse concepts",
+    "publisher_updated": "2026-12-22",
+    "checked": "2026-12-25",
+    "status": "section-read"
+  },
+  {
+    "id": "S22",
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/getting-started/architecture",
+    "scope": "Azure",
+    "section": "Architecture overviews; Lakehouse concepts",
+    "publisher_updated": null,
+    "checked": "2026-12-25",
+    "status": "section-read"
+  }
+]
