@@ -2,6 +2,8 @@
 
 Start with [ArchitectOS learning and professional use](start-here/README.md). For the existing engagement CLI, see [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
+[ArchitectOS Master Prompt](ARCHITECTOS-MASTER-PROMPT.md) — operational modes and execution principles. [Original founding vision](Databricks-AI-PS-Master-Prompt.md).
+
 ## Skills
 - [AI-01 databricks-architecture-advisor](.agents/skills/databricks-architecture-advisor/SKILL.md)
 - [AI-02 spark-performance-advisor](.agents/skills/spark-performance-advisor/SKILL.md)

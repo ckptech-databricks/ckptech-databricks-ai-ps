@@ -2,6 +2,8 @@
 
 **Start here, not by reading the entire repository.** This is a navigation and execution layer over the existing V3.9 workbench, not a new software release or proof of V4.0 readiness.
 
+Use the [ArchitectOS Master Prompt](../ARCHITECTOS-MASTER-PROMPT.md) as the operating context for learning and customer tasks.
+
 Choose your path:
 - [Learn — 12-week execution path](learning-path.md): 180 hours total, one decision artifact per week, original 32 competencies.
 - [Start Week 1 now](week-01.md): baseline, exact reading pages, five sessions, safe Codex setup and practical deliverable.
