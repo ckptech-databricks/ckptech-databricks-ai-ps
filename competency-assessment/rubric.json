@@ -1,0 +1,38 @@
+{
+  "version": "3.8",
+  "levels": {
+    "0": "Awareness",
+    "1": "Accurate explanation",
+    "2": "Design/evaluate",
+    "3": "Observed implementation or troubleshooting",
+    "4": "Independently lead, challenge and defend"
+  },
+  "dimensions": [
+    "problem_framing",
+    "causal_understanding",
+    "tradeoffs",
+    "evidence",
+    "communication"
+  ],
+  "dimension_scale": {
+    "0": "absent",
+    "1": "inaccurate",
+    "2": "partial",
+    "3": "defensible",
+    "4": "independently robust"
+  },
+  "critical": [
+    "no_unsafe_action",
+    "no_fabricated_evidence",
+    "no_unsupported_commitment"
+  ],
+  "modes": [
+    "unassisted",
+    "assisted"
+  ],
+  "phases": [
+    "baseline",
+    "current"
+  ],
+  "note": "No numeric score-to-level conversion; independent reviewer awards supported level."
+}

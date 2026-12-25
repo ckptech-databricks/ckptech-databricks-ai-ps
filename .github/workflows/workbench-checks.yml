@@ -26,6 +26,13 @@ jobs:
       - name: Execute all five synthetic utility demos
         run: python energy-utility-accelerator/demo.py run all --out "$(mktemp -d)/demo"
       - run: python energy-utility-accelerator/commercial/envelope.py
+      - run: python competency-assessment/assessment.py check
+      - name: Verify blank competency baseline
+        run: |
+          d=$(mktemp -d)
+          python competency-assessment/assessment.py template --candidate fixture --mode unassisted --phase baseline --out "$d/blank.json"
+          python competency-assessment/assessment.py assess "$d/blank.json" --out "$d/report.json"
+          python -c 'import json,sys; x=json.load(open(sys.argv[1])); assert x["reviewed"]==0 and x["not_assessed"]==32; print("Blank baseline: 0 reviewed, 32 not assessed; no learner scores")' "$d/report.json"
       - run: python -m unittest discover -s tests -v
       - run: python orchestration/workbench.py plan examples/utility
       - name: Verify incomplete scenario is blocked

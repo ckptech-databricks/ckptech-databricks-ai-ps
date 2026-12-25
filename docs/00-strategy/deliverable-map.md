@@ -25,3 +25,5 @@ V3.5 adds the [commercial intelligence and FinOps toolkit](../../commercial-inte
 V3.6 adds the [interactive customer simulator](../../customer-simulator/README.md), optional live persona adapter and independent scoring workflow. Actual learner practice, live reactions and independently reviewed scores remain open.
 
 V3.7 adds the [energy and utility solution accelerator](../../energy-utility-accelerator/README.md) with five use cases, synthetic demos, source register, RFP/PoV extensions, migration and commercial case. Actual evidence remains missing.
+
+V3.8 adds the [32-competency assessment](../../competency-assessment/README.md), independent evidence review, mode-separated progress and Excel tracker. Original levels and hours preserved; no learner baseline assigned.

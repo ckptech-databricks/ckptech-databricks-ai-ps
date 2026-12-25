@@ -29,3 +29,6 @@ Use `customer-simulator/README.md` for fictional practice. In candidate mode rev
 
 ## V3.7 utility accelerator
 Use `energy-utility-accelerator/README.md` and catalog for fictional utility architecture, data contracts, demonstrations and PoV. Preserve no OT/ETRM write-back and advisory-only maintenance/AI. Industry references are scoped and do not establish regulatory compliance. U09/T7 are proposed extensions only; original R1–R4 policy unchanged. Offline demos and volume envelope are synthetic arithmetic, not workspace evidence or rates. Apply V3.1–V3.6 review workflows, keep actual customer data and results private.
+
+## V3.8 competency assessment
+Use `competency-assessment/README.md` and `review-protocol.md` for personal learning assessment. Preserve original 32 targets and 180 hours. Separate unassisted and AI-assisted baseline/current bundles. Never invent learner levels, scores, independent reviewers or evidence. L3+ requires observed experiment/troubleshooting; L4 additionally independent defense and repeatable decision evidence. No automated conversion from dimension or simulator scores to levels. Keep all actual assessment inputs and outputs private; workbook is a manual tracker, not certification or customer evidence.

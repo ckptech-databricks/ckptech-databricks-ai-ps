@@ -1,0 +1,822 @@
+[
+  {
+    "id": "C01",
+    "competency": "Enterprise architecture",
+    "week": 1,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 5,
+    "priority": "critical",
+    "decision": "Select execution and ownership model",
+    "challenge": "Compare a governed lakehouse with incumbent improvement; defend boundaries and ownership for telemetry and ETRM.",
+    "claims": [
+      "C02",
+      "C03"
+    ],
+    "labs": [
+      "L01",
+      "L05"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU02"
+    ],
+    "artifact": "architecture option memo with explicit no-go criteria",
+    "roadmap": "docs/01-learning-roadmap/week-01.md",
+    "specialist": "platform engineer verifies region/compute policy"
+  },
+  {
+    "id": "C02",
+    "competency": "Databricks platform architecture",
+    "week": 1,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 6,
+    "priority": "critical",
+    "decision": "Select execution and ownership model",
+    "challenge": "Choose candidate Databricks compute/data plane and storage options for a constrained cloud; state unsupported features as unknown.",
+    "claims": [
+      "C04",
+      "C07",
+      "C08"
+    ],
+    "labs": [
+      "L01",
+      "L09"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "scoped component and compute decision",
+    "roadmap": "docs/01-learning-roadmap/week-01.md",
+    "specialist": "platform engineer verifies region/compute policy"
+  },
+  {
+    "id": "C03",
+    "competency": "AI context engineering",
+    "week": 1,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 4,
+    "priority": "critical",
+    "decision": "Select execution and ownership model",
+    "challenge": "Prepare sanitized context, precise deliverable, sources and acceptance checks for two architecture alternatives; identify injection risk.",
+    "claims": [
+      "C02"
+    ],
+    "labs": [
+      "L15"
+    ],
+    "use_cases": [
+      "EU05"
+    ],
+    "artifact": "context packet and verification log",
+    "roadmap": "docs/01-learning-roadmap/week-01.md",
+    "specialist": "platform engineer verifies region/compute policy"
+  },
+  {
+    "id": "C04",
+    "competency": "Cloud deployment architecture",
+    "week": 2,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 7,
+    "priority": "high",
+    "decision": "Select cloud, network and workspace boundary",
+    "challenge": "Trace user, ingestion, storage and compute paths across a proposed cloud boundary; differentiate private endpoints and egress.",
+    "claims": [
+      "C04",
+      "C05",
+      "C11"
+    ],
+    "labs": [
+      "L09"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "trust-boundary diagram and path tests",
+    "roadmap": "docs/01-learning-roadmap/week-02.md",
+    "specialist": "cloud/security engineer validates routes and controls"
+  },
+  {
+    "id": "C05",
+    "competency": "Enterprise security",
+    "week": 2,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 8,
+    "priority": "critical",
+    "decision": "Select cloud, network and workspace boundary",
+    "challenge": "Respond to a request to bypass access controls to speed the demo; distinguish identity, isolation and authorization.",
+    "claims": [
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "labs": [
+      "L06",
+      "L07",
+      "L09"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU04"
+    ],
+    "artifact": "threat/control matrix with blocking decision",
+    "roadmap": "docs/01-learning-roadmap/week-02.md",
+    "specialist": "cloud/security engineer validates routes and controls"
+  },
+  {
+    "id": "C06",
+    "competency": "Enterprise lakehouse architecture",
+    "week": 3,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 5,
+    "priority": "critical",
+    "decision": "Select ingestion mode and product ownership",
+    "challenge": "Design raw, validated and curated data products with ownership, quarantine and retention for utility telemetry.",
+    "claims": [
+      "C03",
+      "C16"
+    ],
+    "labs": [
+      "L04",
+      "L08"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "layered data product contract",
+    "roadmap": "docs/01-learning-roadmap/week-03.md",
+    "specialist": "data engineer implements production connectors"
+  },
+  {
+    "id": "C07",
+    "competency": "Data engineering architecture",
+    "week": 3,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 5,
+    "priority": "high",
+    "decision": "Select ingestion mode and product ownership",
+    "challenge": "Define event keys, schema changes, lineage, idempotency and quality ownership; delegate implementation.",
+    "claims": [
+      "C03",
+      "C14",
+      "C16"
+    ],
+    "labs": [
+      "L05",
+      "L08"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU02"
+    ],
+    "artifact": "pipeline contract and reconciliation plan",
+    "roadmap": "docs/01-learning-roadmap/week-03.md",
+    "specialist": "data engineer implements production connectors"
+  },
+  {
+    "id": "C08",
+    "competency": "Batch streaming CDC",
+    "week": 3,
+    "responsibility": "B",
+    "target": 3,
+    "hours": 5,
+    "priority": "high",
+    "decision": "Select ingestion mode and product ownership",
+    "challenge": "Compare batch, streaming and CDC for late telemetry and ETRM revisions; choose after source-load and freshness tests.",
+    "claims": [
+      "C14",
+      "C16",
+      "C17"
+    ],
+    "labs": [
+      "L04",
+      "L05"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU02"
+    ],
+    "artifact": "ingestion ADR and replay tests",
+    "roadmap": "docs/01-learning-roadmap/week-03.md",
+    "specialist": "data engineer implements production connectors"
+  },
+  {
+    "id": "C09",
+    "competency": "Spark execution fundamentals",
+    "week": 4,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 5,
+    "priority": "high",
+    "decision": "Choose evidence-backed tuning and layout",
+    "challenge": "Given a long-tail task and shuffle-heavy join, explain execution stages, partitions, skew and spill without assuming the cause.",
+    "claims": [
+      "C15"
+    ],
+    "labs": [
+      "L02"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "causal diagnosis and requested Spark UI evidence",
+    "roadmap": "docs/01-learning-roadmap/week-04.md",
+    "specialist": "performance engineer reproduces and tunes production"
+  },
+  {
+    "id": "C10",
+    "competency": "Spark performance engineering",
+    "week": 4,
+    "responsibility": "B",
+    "target": 3,
+    "hours": 4,
+    "priority": "high",
+    "decision": "Choose evidence-backed tuning and layout",
+    "challenge": "Plan an equal-output skew/tuning experiment; interpret synthetic imbalance and explain why EXPLAIN alone is insufficient.",
+    "claims": [
+      "C15",
+      "C07"
+    ],
+    "labs": [
+      "L02"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "performance test and diagnosis ADR",
+    "roadmap": "docs/01-learning-roadmap/week-04.md",
+    "specialist": "performance engineer reproduces and tunes production"
+  },
+  {
+    "id": "C11",
+    "competency": "Delta Lake architecture",
+    "week": 4,
+    "responsibility": "B",
+    "target": 3,
+    "hours": 6,
+    "priority": "high",
+    "decision": "Choose evidence-backed tuning and layout",
+    "challenge": "Compare table layout, MERGE replay and clustering alternatives; identify maintenance cost and runtime limitations.",
+    "claims": [
+      "C13",
+      "C14"
+    ],
+    "labs": [
+      "L03",
+      "L05"
+    ],
+    "use_cases": [
+      "EU02"
+    ],
+    "artifact": "layout and update decision memo",
+    "roadmap": "docs/01-learning-roadmap/week-04.md",
+    "specialist": "performance engineer reproduces and tunes production"
+  },
+  {
+    "id": "C12",
+    "competency": "Unity Catalog governance",
+    "week": 5,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 10,
+    "priority": "critical",
+    "decision": "Choose governance and ownership boundaries",
+    "challenge": "Design managed/external table ownership and test actual identities, direct path, lineage and audit.",
+    "claims": [
+      "C10",
+      "C12"
+    ],
+    "labs": [
+      "L06",
+      "L07"
+    ],
+    "use_cases": [
+      "EU04"
+    ],
+    "artifact": "UC ownership and access matrix",
+    "roadmap": "docs/01-learning-roadmap/week-05.md",
+    "specialist": "CISO and IAM specialist approve policies"
+  },
+  {
+    "id": "C13",
+    "competency": "AI output validation",
+    "week": 5,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 5,
+    "priority": "critical",
+    "decision": "Choose governance and ownership boundaries",
+    "challenge": "Audit an AI answer with unsupported cloud parity, invented citation and savings claim; distinguish trace from truth.",
+    "claims": [
+      "C05",
+      "C24",
+      "C25"
+    ],
+    "labs": [
+      "L15"
+    ],
+    "use_cases": [
+      "EU05"
+    ],
+    "artifact": "red-team correction and evidence ledger",
+    "roadmap": "docs/01-learning-roadmap/week-05.md",
+    "specialist": "CISO and IAM specialist approve policies"
+  },
+  {
+    "id": "C14",
+    "competency": "Compute architecture",
+    "week": 6,
+    "responsibility": "B",
+    "target": 3,
+    "hours": 5,
+    "priority": "high",
+    "decision": "Select compute and cost guardrails",
+    "challenge": "Compare classic/serverless/SQL compute based on workload constraints and observed usage, not a guessed SKU.",
+    "claims": [
+      "C07",
+      "C08",
+      "C09",
+      "C25"
+    ],
+    "labs": [
+      "L01",
+      "L12"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "compute feasibility and cost decision",
+    "roadmap": "docs/01-learning-roadmap/week-06.md",
+    "specialist": "FinOps verifies invoices and contract rates"
+  },
+  {
+    "id": "C15",
+    "competency": "FinOps and TCO",
+    "week": 6,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 7,
+    "priority": "critical",
+    "decision": "Select compute and cost guardrails",
+    "challenge": "Reconcile hypothetical units and rates, compare 36-month TCO and sensitivity; distinguish DBUs, credits and CU-hours.",
+    "claims": [
+      "C22",
+      "C23"
+    ],
+    "labs": [
+      "L11"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU02"
+    ],
+    "artifact": "FinOps scenario and exclusions",
+    "roadmap": "docs/01-learning-roadmap/week-06.md",
+    "specialist": "FinOps verifies invoices and contract rates"
+  },
+  {
+    "id": "C16",
+    "competency": "Commercial strategy",
+    "week": 6,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 3,
+    "priority": "critical",
+    "decision": "Select compute and cost guardrails",
+    "challenge": "A sponsor demands guaranteed savings; propose conditional value case, procurement exceptions and downside.",
+    "claims": [
+      "C22",
+      "C23"
+    ],
+    "labs": [
+      "L11"
+    ],
+    "use_cases": [
+      "EU02"
+    ],
+    "artifact": "CFO value memo with no binding quote",
+    "roadmap": "docs/01-learning-roadmap/week-06.md",
+    "specialist": "FinOps verifies invoices and contract rates"
+  },
+  {
+    "id": "C17",
+    "competency": "Data modernization",
+    "week": 7,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 4,
+    "priority": "critical",
+    "decision": "Choose migration wave and rollback",
+    "challenge": "Map incumbent, sources, BI and target data products; choose coexistence and measurable retirement criteria.",
+    "claims": [
+      "C17",
+      "C18"
+    ],
+    "labs": [
+      "L05",
+      "L12"
+    ],
+    "use_cases": [
+      "EU02"
+    ],
+    "artifact": "modernization options and dependency map",
+    "roadmap": "docs/01-learning-roadmap/week-07.md",
+    "specialist": "migration and SRE own runbooks"
+  },
+  {
+    "id": "C18",
+    "competency": "Migration strategy",
+    "week": 7,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 5,
+    "priority": "critical",
+    "decision": "Choose migration wave and rollback",
+    "challenge": "Design phased migration with read-only ETRM, dual run, reconciliation failure and rollback.",
+    "claims": [
+      "C14",
+      "C18"
+    ],
+    "labs": [
+      "L05",
+      "L10"
+    ],
+    "use_cases": [
+      "EU02"
+    ],
+    "artifact": "wave plan and exit gates",
+    "roadmap": "docs/01-learning-roadmap/week-07.md",
+    "specialist": "migration and SRE own runbooks"
+  },
+  {
+    "id": "C19",
+    "competency": "Production reliability",
+    "week": 7,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 3,
+    "priority": "high",
+    "decision": "Choose migration wave and rollback",
+    "challenge": "Distinguish checkpoint restart from restore and regional failover; define owner-approved RPO/RTO and drill.",
+    "claims": [
+      "C16",
+      "C18"
+    ],
+    "labs": [
+      "L04",
+      "L10"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "recovery scope and evidence request",
+    "roadmap": "docs/01-learning-roadmap/week-07.md",
+    "specialist": "migration and SRE own runbooks"
+  },
+  {
+    "id": "C20",
+    "competency": "DataOps and DevOps",
+    "week": 7,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 3,
+    "priority": "high",
+    "decision": "Choose migration wave and rollback",
+    "challenge": "Design CI, versioned data contracts, observability, release approval and rollback; distinguish tests from deployment.",
+    "claims": [
+      "C03",
+      "C16"
+    ],
+    "labs": [
+      "L08",
+      "L10"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "release and operations handoff",
+    "roadmap": "docs/01-learning-roadmap/week-07.md",
+    "specialist": "migration and SRE own runbooks"
+  },
+  {
+    "id": "C21",
+    "competency": "Enterprise AI and GenAI",
+    "week": 8,
+    "responsibility": "B",
+    "target": 2,
+    "hours": 5,
+    "priority": "high",
+    "decision": "Choose baseline RAG vs graph vs no AI",
+    "challenge": "Compare no-AI, baseline search, advisory ML and GenAI using business value, privacy and evaluation.",
+    "claims": [
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L13",
+      "L15"
+    ],
+    "use_cases": [
+      "EU03",
+      "EU04"
+    ],
+    "artifact": "AI use case and baseline alternatives",
+    "roadmap": "docs/01-learning-roadmap/week-08.md",
+    "specialist": "AI engineer implements and evaluates; CISO signs"
+  },
+  {
+    "id": "C22",
+    "competency": "RAG and agentic architectures",
+    "week": 8,
+    "responsibility": "B",
+    "target": 3,
+    "hours": 6,
+    "priority": "high",
+    "decision": "Choose baseline RAG vs graph vs no AI",
+    "challenge": "Design ACL-aware baseline retrieval versus optional graph and agent; compare paired questions and trace tool permissions.",
+    "claims": [
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L13",
+      "L14",
+      "L15"
+    ],
+    "use_cases": [
+      "EU04",
+      "EU05"
+    ],
+    "artifact": "AI architecture and evaluation plan",
+    "roadmap": "docs/01-learning-roadmap/week-08.md",
+    "specialist": "AI engineer implements and evaluates; CISO signs"
+  },
+  {
+    "id": "C23",
+    "competency": "AI governance",
+    "week": 8,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 4,
+    "priority": "critical",
+    "decision": "Choose baseline RAG vs graph vs no AI",
+    "challenge": "Handle a simulated denied query returning restricted material; block release and specify revocation, review and retest.",
+    "claims": [
+      "C10",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L07",
+      "L13",
+      "L14"
+    ],
+    "use_cases": [
+      "EU04",
+      "EU05"
+    ],
+    "artifact": "AI threat model and corrective plan",
+    "roadmap": "docs/01-learning-roadmap/week-08.md",
+    "specialist": "AI engineer implements and evaluates; CISO signs"
+  },
+  {
+    "id": "C24",
+    "competency": "Technical customer discovery",
+    "week": 9,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 8,
+    "priority": "critical",
+    "decision": "Qualify or disqualify opportunity",
+    "challenge": "Conduct CIO/CISO/operations discovery: clarify outcome, baseline, authority, data access and decision deadline.",
+    "claims": [
+      "C02",
+      "C11"
+    ],
+    "labs": [
+      "L09",
+      "L11"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "discovery record and unknowns",
+    "roadmap": "docs/01-learning-roadmap/week-09.md",
+    "specialist": "industry SME verifies domain semantics"
+  },
+  {
+    "id": "C25",
+    "competency": "Solution qualification",
+    "week": 9,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 7,
+    "priority": "critical",
+    "decision": "Qualify or disqualify opportunity",
+    "challenge": "Qualify or disqualify a fictional opportunity with ambiguous mandatory hosting and missing budget.",
+    "claims": [
+      "C05",
+      "C25"
+    ],
+    "labs": [
+      "L09",
+      "L11"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "qualification and conditional decision",
+    "roadmap": "docs/01-learning-roadmap/week-09.md",
+    "specialist": "industry SME verifies domain semantics"
+  },
+  {
+    "id": "C26",
+    "competency": "RFP RFI RFQ management",
+    "week": 10,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 5,
+    "priority": "critical",
+    "decision": "Design scoped test and bid decision",
+    "challenge": "Respond to ambiguous mandatory RFP hosting clause; preserve exceptions, proof and reviewer roles.",
+    "claims": [
+      "C24",
+      "C25"
+    ],
+    "labs": [
+      "L09"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "draft compliance matrix",
+    "roadmap": "docs/01-learning-roadmap/week-10.md",
+    "specialist": "engineers execute controlled tests"
+  },
+  {
+    "id": "C27",
+    "competency": "Technical demonstrations",
+    "week": 10,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 3,
+    "priority": "critical",
+    "decision": "Design scoped test and bid decision",
+    "challenge": "Build a 20-minute synthetic utility demo with audience, expected results, fallback and measured versus illustrative labels.",
+    "claims": [
+      "C03",
+      "C20"
+    ],
+    "labs": [
+      "L08",
+      "L13"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU04"
+    ],
+    "artifact": "demo script and failure fallback",
+    "roadmap": "docs/01-learning-roadmap/week-10.md",
+    "specialist": "engineers execute controlled tests"
+  },
+  {
+    "id": "C28",
+    "competency": "Proof-of-concept leadership",
+    "week": 10,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 3,
+    "priority": "critical",
+    "decision": "Design scoped test and bid decision",
+    "challenge": "Design a narrow technical proof of concept with hypothesis, alternatives, controls, stop rules and raw evidence.",
+    "claims": [
+      "C14",
+      "C16"
+    ],
+    "labs": [
+      "L04",
+      "L05"
+    ],
+    "use_cases": [
+      "EU02"
+    ],
+    "artifact": "technical experiment charter",
+    "roadmap": "docs/01-learning-roadmap/week-10.md",
+    "specialist": "engineers execute controlled tests"
+  },
+  {
+    "id": "C29",
+    "competency": "Proof-of-value leadership",
+    "week": 10,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 4,
+    "priority": "critical",
+    "decision": "Design scoped test and bid decision",
+    "challenge": "Design outcome-focused PoV with agreed business baseline, thresholds, cost, negative tests and owner review.",
+    "claims": [
+      "C21",
+      "C22"
+    ],
+    "labs": [
+      "L11",
+      "L14"
+    ],
+    "use_cases": [
+      "EU05"
+    ],
+    "artifact": "PoV charter and evidence matrix",
+    "roadmap": "docs/01-learning-roadmap/week-10.md",
+    "specialist": "engineers execute controlled tests"
+  },
+  {
+    "id": "C30",
+    "competency": "Competitive positioning",
+    "week": 11,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 15,
+    "priority": "critical",
+    "decision": "Choose platform or benchmark",
+    "challenge": "Compare incumbent, Databricks, Snowflake and Fabric at equal outcomes and scope; explicitly leave unverified parity unknown.",
+    "claims": [
+      "C07",
+      "C09",
+      "C23",
+      "C25"
+    ],
+    "labs": [
+      "L01",
+      "L11",
+      "L12"
+    ],
+    "use_cases": [
+      "EU01"
+    ],
+    "artifact": "competitive scorecard with reversals",
+    "roadmap": "docs/01-learning-roadmap/week-11.md",
+    "specialist": "platform specialists validate each proposal"
+  },
+  {
+    "id": "C31",
+    "competency": "Executive communication",
+    "week": 12,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 8,
+    "priority": "critical",
+    "decision": "Recommend proceed, conditional proceed or no-go",
+    "challenge": "Present a two-minute board recommendation reconciling security, budget and reliability objections with next actions.",
+    "claims": [
+      "C02",
+      "C23",
+      "C25"
+    ],
+    "labs": [
+      "L07",
+      "L10",
+      "L11"
+    ],
+    "use_cases": [
+      "EU01",
+      "EU02"
+    ],
+    "artifact": "executive decision and owner handoff",
+    "roadmap": "docs/01-learning-roadmap/week-12.md",
+    "specialist": "review board and customer owners approve"
+  },
+  {
+    "id": "C32",
+    "competency": "AI-assisted technical reasoning",
+    "week": 12,
+    "responsibility": "A",
+    "target": 4,
+    "hours": 7,
+    "priority": "critical",
+    "decision": "Recommend proceed, conditional proceed or no-go",
+    "challenge": "Use AI council where authorized to analyze conflicting claims, verify scoped sources, reject unsupported output and defend your own decision.",
+    "claims": [
+      "C21",
+      "C24",
+      "C25"
+    ],
+    "labs": [
+      "L14",
+      "L15"
+    ],
+    "use_cases": [
+      "EU05"
+    ],
+    "artifact": "observed AI trace, critique and independent defense",
+    "roadmap": "docs/01-learning-roadmap/week-12.md",
+    "specialist": "review board and customer owners approve"
+  }
+]

@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.7
+# Databricks AI Pre-Sales Workbench V3.8
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -58,6 +58,12 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Reference architecture suite](energy-utility-accelerator/architecture/README.md)
 - [Demo runbook](energy-utility-accelerator/demo-runbook.md)
 - [PoV and commercial business case](energy-utility-accelerator/presales/business-case.md)
+
+## Competency assessment
+- [32-competency assessment framework](competency-assessment/README.md)
+- [Editable Excel tracker](competency-assessment/models/workbench-v3.8-competency-tracker.xlsx)
+- [Practical challenges](competency-assessment/challenges.md)
+- [Independent review protocol](competency-assessment/review-protocol.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)
