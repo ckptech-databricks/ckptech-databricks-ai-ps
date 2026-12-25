@@ -1,6 +1,6 @@
 # Databricks AI Pre-Sales Workbench V3.9
 
-Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
+Start with [ArchitectOS learning and professional use](start-here/README.md). For the existing engagement CLI, see [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
 ## Skills
 - [AI-01 databricks-architecture-advisor](.agents/skills/databricks-architecture-advisor/SKILL.md)

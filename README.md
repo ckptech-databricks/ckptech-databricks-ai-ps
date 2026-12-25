@@ -1,5 +1,7 @@
 # Databricks learning roadmap around AI-assisted architecture and pre-sales leadership
 
+> **New learner and practitioner entry point:** [Start here — ArchitectOS learning and professional use](./start-here/README.md). Follow the 12-week path or select the customer engagement workflow; the original roadmap and repository map remain below.
+
 The objective should be to develop architectural judgment, technical validation skills and customer-facing leadership while leveraging AI for detailed engineering work.
 ## What you should master vs. delegate to AI
 
