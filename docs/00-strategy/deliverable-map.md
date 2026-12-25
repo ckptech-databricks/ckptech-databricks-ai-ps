@@ -27,3 +27,5 @@ V3.6 adds the [interactive customer simulator](../../customer-simulator/README.m
 V3.7 adds the [energy and utility solution accelerator](../../energy-utility-accelerator/README.md) with five use cases, synthetic demos, source register, RFP/PoV extensions, migration and commercial case. Actual evidence remains missing.
 
 V3.8 adds the [32-competency assessment](../../competency-assessment/README.md), independent evidence review, mode-separated progress and Excel tracker. Original levels and hours preserved; no learner baseline assigned.
+
+V3.9 adds [six industry solution accelerators](../../industry-accelerators/README.md) extending the original non-utility cases with architectures, demos, discovery, RFP/PoV, migration and commercial guides. No real workspace, commercial, learner or compliance result.

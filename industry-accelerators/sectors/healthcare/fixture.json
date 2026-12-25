@@ -1,0 +1,58 @@
+{
+  "notice": "Entirely fictional operational rows; no PHI",
+  "encounters": [
+    [
+      "e1",
+      "facility-A",
+      "2026-01-01",
+      "completed"
+    ],
+    [
+      "e1",
+      "facility-A",
+      "2026-01-01",
+      "completed"
+    ],
+    [
+      "e2",
+      "facility-A",
+      "2026-01-01",
+      "completed"
+    ],
+    [
+      "e3",
+      "facility-B",
+      "2026-01-01",
+      "cancelled"
+    ]
+  ],
+  "documents": [
+    {
+      "id": "H1",
+      "text": "operations scheduling manual",
+      "roles": [
+        "operations",
+        "privacy"
+      ]
+    },
+    {
+      "id": "H2",
+      "text": "operations restricted procedure",
+      "roles": [
+        "privacy"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "role": "operations",
+      "query": "operations"
+    },
+    {
+      "id": "q2",
+      "role": "unknown",
+      "query": "operations"
+    }
+  ]
+}

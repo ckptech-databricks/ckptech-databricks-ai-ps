@@ -1,0 +1,90 @@
+[
+  {
+    "id": "I01",
+    "title": "BIS / BCBS 239",
+    "url": "https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting",
+    "scope": "Risk aggregation/reporting principles; systemic-bank focus",
+    "limit": "Confirm institution and local supervisory applicability.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I02",
+    "title": "NAIC artificial intelligence topic",
+    "url": "https://content.naic.org/insurance-topics/artificial-intelligence",
+    "scope": "AI governance and consumer outcomes; describes 2023 model bulletin",
+    "limit": "US state adoption and actual applicable law require counsel; not a compliance opinion.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I03",
+    "title": "NIST SP 800-82 Rev 3 final",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+    "scope": "OT safety, reliability, security context",
+    "limit": "Named final revision; recheck newer revisions/drafts and local controls.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I04",
+    "title": "GS1 EPCIS overview",
+    "url": "https://support.gs1.org/support/solutions/articles/43000755325",
+    "scope": "Visibility event semantics",
+    "limit": "Not a forecasting standard; fixture not EPCIS-conformant.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I05",
+    "title": "HL7 FHIR R4 overview",
+    "url": "https://hl7.org/fhir/R4/overview.html",
+    "scope": "Electronic health information exchange",
+    "limit": "Named R4 version; confirm source profile/version; no FHIR conformance.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I06",
+    "title": "HHS minimum necessary guidance",
+    "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html",
+    "scope": "US HIPAA purpose and access minimization, subject to exceptions",
+    "limit": "Confirm covered entity, use, exceptions and jurisdiction; no global applicability.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I07",
+    "title": "3GPP TS 28.552 specification index",
+    "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3413",
+    "scope": "5G performance measurement specification metadata",
+    "limit": "Index only; actual release/vendor KPI semantics not verified; synthetic ratio not a standardized KPI.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P01",
+    "title": "Databricks AWS reference architectures",
+    "url": "https://docs.databricks.com/aws/en/lakehouse-architecture/reference",
+    "scope": "Candidate governed lakehouse ingestion, storage and serving",
+    "limit": "AWS scope; recheck cloud/region/tier and permissions.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P02",
+    "title": "Databricks AUTO CDC",
+    "url": "https://docs.databricks.com/aws/en/ldp/cdc",
+    "scope": "CDC and snapshot processing options",
+    "limit": "Source ordering and semantics, runtime/edition and availability require review.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P03",
+    "title": "Databricks AI Search filtering",
+    "url": "https://docs.databricks.com/aws/en/ai-search/filtering-guide",
+    "scope": "Endpoint-specific query filter syntax",
+    "limit": "Filter alone is not authorization; test identity, direct access and revocation.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P04",
+    "title": "Databricks MLflow agent evaluation",
+    "url": "https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/concepts/eval-harness",
+    "scope": "Evaluation datasets and scorers for GenAI",
+    "limit": "Not proof of predictive model or forecast accuracy; independent human calibration.",
+    "checked": "2026-12-25"
+  }
+]

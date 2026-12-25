@@ -1,0 +1,418 @@
+[
+  {
+    "id": "BANK",
+    "slug": "banking",
+    "original": "01-banking",
+    "name": "Banking",
+    "goal": "Risk reporting and fraud analytics",
+    "conflict": "Transaction reconciliation conflicts with restricted PII access.",
+    "sources": [
+      "I01",
+      "P01",
+      "P02"
+    ],
+    "claims": [
+      "C03",
+      "C10",
+      "C14",
+      "C16",
+      "C21",
+      "C22"
+    ],
+    "labs": [
+      "L05",
+      "L06",
+      "L07",
+      "L08",
+      "L11",
+      "L15"
+    ],
+    "competencies": [
+      "C05",
+      "C08",
+      "C12",
+      "C15",
+      "C24",
+      "C29"
+    ],
+    "skills": [
+      "governance-security-advisor",
+      "delta-optimization-advisor",
+      "enterprise-ai-architect",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "security_reviewer",
+      "data_performance",
+      "ai_architect",
+      "commercial_advisor"
+    ],
+    "inputs": "Core banking and ledger snapshots, approved transaction CDC, risk reference data and investigator feedback",
+    "bronze": "Immutable transaction revisions and ledger snapshots, restricted identity crosswalk separate",
+    "silver": "As-of transaction state by ID/revision; reconcile by legal entity and currency; quarantine conflicting revisions",
+    "gold": "Risk reporting aggregates and human-reviewed fraud triage",
+    "entities": "transaction revision (txn_id, revision, recorded_utc, entity, currency, signed_minor_units, status); ledger control (entity, currency, cutoff, total); alert review (case_id, label_available_at, decision_owner)",
+    "decision": "Separate reconciliation evidence from restricted identity access; baseline analyst triage before ML.",
+    "questions": [
+      "Which legal entities, reporting cutoffs and risk metrics are authoritative?",
+      "How do reversals, corrections and currency rounding reconcile to ledger?",
+      "Which roles need identity and which only aggregate exposure?",
+      "What are actual fraud review label delays, false-alert costs and escalation rules?",
+      "What stress-period reporting SLA, volume, retention and jurisdiction apply?"
+    ],
+    "owner": "Risk controller and CISO; fraud operations owns labels and triage",
+    "metric": "Reconciled reporting cycles and analyst-reviewed alerts at equivalent quality",
+    "benefit": "Reduced reconciliation effort and review backlog; no avoided-loss claim without causal evidence",
+    "stop": "Unexplained ledger difference, unauthorized identity access, or unsupported fraud decision",
+    "change": "A vendor claims all regions support a needed feature. Require deployment-specific evidence.",
+    "migration": "Parallel risk report by legal entity and currency; keep core banking and ledger authoritative; rollback BI pointer if variance unexplained.",
+    "demo": "banking",
+    "test": "Compare as-of ledger controls by entity/currency; replay revisions, deny unauthorized identity, evaluate held-out fraud triage labels separately.",
+    "clause": "Provide reconciled risk reports without exposing restricted identity fields."
+  },
+  {
+    "id": "INS",
+    "slug": "insurance",
+    "original": "02-insurance",
+    "name": "Insurance",
+    "goal": "Claims analytics and document retrieval",
+    "conflict": "Claims definitions vary by business line.",
+    "sources": [
+      "I02",
+      "P01",
+      "P03",
+      "P04"
+    ],
+    "claims": [
+      "C03",
+      "C10",
+      "C14",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L05",
+      "L07",
+      "L08",
+      "L13",
+      "L15"
+    ],
+    "competencies": [
+      "C06",
+      "C12",
+      "C22",
+      "C23",
+      "C24",
+      "C29"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "governance-security-advisor",
+      "enterprise-ai-architect"
+    ],
+    "agents": [
+      "platform_architect",
+      "security_reviewer",
+      "ai_architect"
+    ],
+    "inputs": "Read-only claims and policy administration exports; approved policy wording and version history",
+    "bronze": "Immutable claim status history and versioned policy documents with effective intervals",
+    "silver": "Business-line-specific status dictionary, claims as-of state, document version and role mapping",
+    "gold": "Line-specific claims counts and authorized policy retrieval for adjuster review",
+    "entities": "claim revision (claim_id, line, revision, status, effective_time); status dictionary (line, status, canonical_status, version); policy document (policy_id, version, effective_from/to, roles, text)",
+    "decision": "Keep distinct claim semantics; retrieve policy wording effective at relevant date, not merely latest.",
+    "questions": [
+      "Who owns each business-line status mapping and reopened-claim rules?",
+      "Which policy version applies to loss date and jurisdiction?",
+      "Which claims fields or policy documents are restricted?",
+      "What evidence is required for an adjuster to accept a citation?",
+      "Which consumer-impacting AI uses are prohibited or subject to review?"
+    ],
+    "owner": "Claims owner, compliance and policy-content owner",
+    "metric": "Reconciled claims reporting and authorized policy lookup per reviewed case",
+    "benefit": "Less manual status reconciliation and document search; no automatic claim decision or payout saving",
+    "stop": "Outdated policy cited, line definition mismatch, or forbidden retrieval",
+    "change": "A model cites outdated policy wording. Block use and require effective-date and citation tests.",
+    "migration": "Pilot one line; compare claims counts and loss-date policy lookups; retain incumbent claims adjudication and rollback search.",
+    "demo": "insurance",
+    "test": "Reconcile each line using approved dictionary; test unknown status, expired versions, unknown role and citation/abstention.",
+    "clause": "Reconcile line-specific claim metrics and retrieve only applicable authorized policy versions."
+  },
+  {
+    "id": "MFG",
+    "slug": "manufacturing",
+    "original": "04-manufacturing",
+    "name": "Manufacturing",
+    "goal": "Equipment quality and predictive maintenance",
+    "conflict": "Plant network intermittent.",
+    "sources": [
+      "I03",
+      "P01",
+      "P02",
+      "P04"
+    ],
+    "claims": [
+      "C03",
+      "C11",
+      "C14",
+      "C16",
+      "C21"
+    ],
+    "labs": [
+      "L04",
+      "L05",
+      "L08",
+      "L09",
+      "L10",
+      "L15"
+    ],
+    "competencies": [
+      "C04",
+      "C08",
+      "C11",
+      "C19",
+      "C21",
+      "C29"
+    ],
+    "skills": [
+      "cloud-deployment-advisor",
+      "delta-optimization-advisor",
+      "enterprise-ai-architect"
+    ],
+    "agents": [
+      "platform_architect",
+      "data_performance",
+      "ai_architect"
+    ],
+    "inputs": "Approved read-only historian/quality export, MES lot context and CMMS labels",
+    "bronze": "Buffered immutable quality and condition events with source sequence and arrival time",
+    "silver": "Replay dedup, conflict quarantine, late-event disposition and point-in-time feature snapshots",
+    "gold": "Lot quality analytics and advisory maintenance scores for human review",
+    "entities": "quality event (event_id, asset_id, lot_id, event_utc, arrival_utc, value, unit); feature snapshot (asset_id, cutoff_utc, vibration, label_observed_utc); lot master (lot_id, plant, product)",
+    "decision": "Size buffering/replay for intermittent plant networks; compare rules with predictive model, no control writes.",
+    "questions": [
+      "How long may plant connectivity be unavailable and what buffers are approved?",
+      "Which lot genealogy and measurement units are authoritative?",
+      "What duplicates, conflicts and late quality records occur?",
+      "Which labels and inspection outcomes are available without future leakage?",
+      "Who owns safety, rollback and false-alarm tolerance?"
+    ],
+    "owner": "Plant operations, quality engineer, OT security and maintenance owner",
+    "metric": "Reconciled quality events and reviewed maintenance alerts",
+    "benefit": "Reduced manual quality investigation and avoidable review effort; downtime benefits only with measured attribution",
+    "stop": "Lost/conflicting events silently accepted, control-path access or unsafe maintenance action",
+    "change": "CDC replay duplicates quality events after outage. Freeze quality promotion and retest.",
+    "migration": "Isolated plant pilot, offline buffer/replay drill, parallel lot reporting; keep MES/PLC authoritative; stop new export if source affected.",
+    "demo": "manufacturing",
+    "test": "Replay and reconcile quality event dispositions; time/asset holdout, false alert and miss cost; actual outage/recovery and reverse-path denial.",
+    "clause": "Demonstrate replay-safe quality analytics and advisory maintenance without operational control."
+  },
+  {
+    "id": "RET",
+    "slug": "retail",
+    "original": "05-retail",
+    "name": "Retail",
+    "goal": "Demand forecasting and BI",
+    "conflict": "Seasonal peak and capacity budget conflict.",
+    "sources": [
+      "I04",
+      "P01",
+      "P02",
+      "P04"
+    ],
+    "claims": [
+      "C03",
+      "C07",
+      "C09",
+      "C16",
+      "C21",
+      "C22"
+    ],
+    "labs": [
+      "L01",
+      "L08",
+      "L11",
+      "L12",
+      "L15"
+    ],
+    "competencies": [
+      "C06",
+      "C14",
+      "C15",
+      "C21",
+      "C29",
+      "C30"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "enterprise-ai-architect",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "platform_architect",
+      "ai_architect",
+      "commercial_advisor"
+    ],
+    "inputs": "POS orders/returns, stock availability, product/store master, promotion calendar",
+    "bronze": "Immutable sales/return events and stock snapshots",
+    "silver": "Reconciled net units, item/store/day grain, stockout flags, time-valid promotion features",
+    "gold": "BI and advisory demand forecast with baseline error by segment",
+    "entities": "sale event (id, store, sku, timestamp, signed_units); daily demand (store, sku, day, units, in_stock); forecast (cutoff, horizon, baseline, candidate, actual)",
+    "decision": "Compare time-valid seasonal baseline against candidate; size promotion peak using measured concurrency and cost ceiling.",
+    "questions": [
+      "How are returns, cancellations and stockouts represented?",
+      "What forecast horizon and service-level decisions are needed?",
+      "Which promotions were known at prediction time?",
+      "What peak concurrency and promotion-window cost ceiling apply?",
+      "Which store/SKU segments and baseline accuracy matter?"
+    ],
+    "owner": "Merchandising, inventory planning and finance",
+    "metric": "Successful forecast runs and BI queries meeting agreed error/latency under promotion peak",
+    "benefit": "Reduced manual forecast adjustment and inventory mismatch; no revenue lift or stockout savings without validated counterfactual",
+    "stop": "Future leakage, censored demand treated as zero, or peak budget exceeded",
+    "change": "Compute cost spikes during promotion. Reopen sizing and budget; compare actual workload economics.",
+    "migration": "Parallel store/SKU reporting and forecast shadow mode; keep ordering system authoritative; rollback to approved baseline.",
+    "demo": "retail",
+    "test": "Net units parity and temporal baseline WAPE; exclude explicitly censored periods and report coverage; live concurrency/cost and actual candidate comparison.",
+    "clause": "Demonstrate equivalent BI and time-valid forecast evaluation under agreed peak budget."
+  },
+  {
+    "id": "HEALTH",
+    "slug": "healthcare",
+    "original": "06-healthcare",
+    "name": "Healthcare",
+    "goal": "Operations and document search",
+    "conflict": "Patient-identifiable data restricted.",
+    "sources": [
+      "I05",
+      "I06",
+      "P01",
+      "P03",
+      "P04"
+    ],
+    "claims": [
+      "C03",
+      "C10",
+      "C11",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L06",
+      "L07",
+      "L08",
+      "L09",
+      "L13",
+      "L15"
+    ],
+    "competencies": [
+      "C05",
+      "C12",
+      "C22",
+      "C23",
+      "C24",
+      "C29"
+    ],
+    "skills": [
+      "governance-security-advisor",
+      "enterprise-ai-architect",
+      "databricks-architecture-advisor"
+    ],
+    "agents": [
+      "security_reviewer",
+      "ai_architect",
+      "platform_architect"
+    ],
+    "inputs": "Approved operational encounter export and nonclinical policy/procedure library",
+    "bronze": "Restricted synthetic encounter history and versioned operational documents",
+    "silver": "Purpose-scoped access, encounter dedup and approved aggregation; document ACL and validity mapping",
+    "gold": "Operational counts and authorized document search, not clinical recommendations",
+    "entities": "encounter (fictional encounter_id, facility, service_day, status); operational document (id, version, roles, text); retrieval request (trusted role, query, allowed IDs)",
+    "decision": "Minimize identifiable data exposure; choose operational aggregates and authorized nonclinical retrieval.",
+    "questions": [
+      "What operational outcome and encounter definition is approved?",
+      "Which roles/purposes require identifiable data and what is the legal basis?",
+      "Which jurisdiction, contractual controls, residency and retention apply?",
+      "What FHIR version/profile or export contract does the source actually implement?",
+      "What denial, revocation and audit tests must privacy and security owners witness?"
+    ],
+    "owner": "Privacy officer, operational data owner and CISO",
+    "metric": "Approved operational reports and authorized document requests",
+    "benefit": "Reduced operational report preparation and policy lookup effort; no clinical outcome claim",
+    "stop": "Unauthorized disclosure, clinical advice from demo or unapproved patient data use",
+    "change": "Unauthorized retrieval test fails. Suspend search and require independent correction and retest.",
+    "migration": "Pilot synthetic operations reporting and nonclinical library; validate actual access only in approved environment; keep EHR unchanged.",
+    "demo": "healthcare",
+    "test": "Operational aggregate parity, forbidden/unknown roles and stale ACL tests, actual index direct-path denial; independent privacy review.",
+    "clause": "Provide purpose-scoped operational reporting and nonclinical retrieval with demonstrated denial controls."
+  },
+  {
+    "id": "TEL",
+    "slug": "telecommunications",
+    "original": "07-telecommunications",
+    "name": "Telecommunications",
+    "goal": "Network telemetry and customer analytics",
+    "conflict": "High event volume and late records.",
+    "sources": [
+      "I07",
+      "P01",
+      "P02"
+    ],
+    "claims": [
+      "C03",
+      "C07",
+      "C11",
+      "C16",
+      "C22"
+    ],
+    "labs": [
+      "L01",
+      "L04",
+      "L08",
+      "L10",
+      "L11",
+      "L12"
+    ],
+    "competencies": [
+      "C04",
+      "C08",
+      "C14",
+      "C15",
+      "C19",
+      "C30"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "cloud-deployment-advisor",
+      "spark-performance-advisor",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "platform_architect",
+      "data_performance",
+      "commercial_advisor"
+    ],
+    "inputs": "Approved network performance counters and minimized customer/service aggregates",
+    "bronze": "Immutable counter events with vendor/release, timestamps and arrival metadata",
+    "silver": "Replay-safe dedup, late-event disposition, reset and missing-window detection, permitted service dimensions",
+    "gold": "Network KPI aggregates and customer/service analytics without network control",
+    "entities": "counter event (id, cell, window, event_utc, arrival_utc, counter_type, numerator, denominator); service aggregate (region, window, active_services); KPI definition (release, unit, formula)",
+    "decision": "Choose event-time aggregation and late-data policy; weighted ratio rather than average of ratios; compare incumbent discount fairly.",
+    "questions": [
+      "Which release/vendor defines each KPI and counter reset semantics?",
+      "What peak EPS, size, lateness, retention and window completeness apply?",
+      "Which customer/service dimensions may be joined without subscriber exposure?",
+      "What freshness and recovery SLAs are approved?",
+      "What actual incumbent discount, minimum commitments and matched workloads apply?"
+    ],
+    "owner": "Network operations, privacy and commercial owner",
+    "metric": "Correct KPI windows and approved customer analytics at measured peak",
+    "benefit": "Reduced manual KPI investigation and reporting effort; no churn or revenue claim without measured evidence",
+    "stop": "Invalid denominator, missing windows hidden, forbidden subscriber access or unsupported discount comparison",
+    "change": "Incumbent offers steep discount. Recalculate effective rates and equivalent outcome costs; no forced vendor selection.",
+    "migration": "Parallel selected cell/window aggregates and late/replay tests; preserve OSS/BSS as authoritative; rollback consumer pointer.",
+    "demo": "telecommunications",
+    "test": "Reconcile weighted KPI windows, duplicate and late events, zero denominator and permitted service aggregates; live peak and recovery.",
+    "clause": "Provide replay-safe network KPI and customer analytics at equivalent SLA and cost."
+  }
+]

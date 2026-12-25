@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.8
+# Databricks AI Pre-Sales Workbench V3.9
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -64,6 +64,11 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Editable Excel tracker](competency-assessment/models/workbench-v3.8-competency-tracker.xlsx)
 - [Practical challenges](competency-assessment/challenges.md)
 - [Independent review protocol](competency-assessment/review-protocol.md)
+
+## Enterprise industry solution accelerators
+- [Six sector offerings](industry-accelerators/README.md)
+- [Official industry and platform source register](industry-accelerators/source-register.md)
+- [Shared demo runbook](industry-accelerators/demo-runbook.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

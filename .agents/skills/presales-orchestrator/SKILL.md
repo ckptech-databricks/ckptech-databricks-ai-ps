@@ -28,3 +28,6 @@ For energy and utility work use `energy-utility-accelerator/catalog.json`, `arch
 
 ## V3.8 assisted practice
 For competency practice use `competency-assessment/catalog.json` and `integration.md`. Only support the current challenge when assisted mode is declared; do not generate a learner's independent evidence or grade. Ask the human learner to defend their own decision, verify actual assistance and retain dissent. Independent review and actual artifacts determine proficiency.
+
+## V3.9 sector routing
+Use `industry-accelerators/catalog.json` and sector guides for banking, insurance, manufacturing, retail, healthcare and telecommunications. Use existing skills and agents only where authorized, scope industry semantics with domain owners, and use V3.4 labs and V3.5 models. Do not reuse fictional utility requirements as sector commitments. No regulatory or performance claims from synthetic demos.

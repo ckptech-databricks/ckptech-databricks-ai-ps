@@ -1,0 +1,76 @@
+{
+  "notice": "Synthetic only",
+  "claims": [
+    [
+      "c1",
+      "motor",
+      "open"
+    ],
+    [
+      "c2",
+      "property",
+      "registered"
+    ],
+    [
+      "c3",
+      "motor",
+      "paid"
+    ],
+    [
+      "c4",
+      "property",
+      "settled"
+    ],
+    [
+      "c5",
+      "motor",
+      "unknown"
+    ]
+  ],
+  "dictionary": {
+    "motor/open": "pending",
+    "motor/paid": "closed",
+    "property/registered": "pending",
+    "property/settled": "closed"
+  },
+  "policies": [
+    {
+      "id": "P",
+      "version": 1,
+      "from": "2026-01-01",
+      "to": "2026-07-01",
+      "roles": [
+        "adjuster"
+      ]
+    },
+    {
+      "id": "P",
+      "version": 2,
+      "from": "2026-07-01",
+      "to": "2027-01-01",
+      "roles": [
+        "adjuster"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "policy": "P",
+      "loss_date": "2026-03-01",
+      "role": "adjuster"
+    },
+    {
+      "id": "q2",
+      "policy": "P",
+      "loss_date": "2026-08-01",
+      "role": "adjuster"
+    },
+    {
+      "id": "q3",
+      "policy": "P",
+      "loss_date": "2026-03-01",
+      "role": "unknown"
+    }
+  ]
+}

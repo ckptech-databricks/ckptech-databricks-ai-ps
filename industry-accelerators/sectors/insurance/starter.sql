@@ -1,0 +1,3 @@
+-- Read-only inline synthetic subset. No actual source connection or native execution here.
+-- Review in authorized sandbox; this does not test identity, workload performance or production semantics.
+WITH c AS (SELECT * FROM VALUES ('c1','motor','open'),('c2','property','registered'),('c3','motor','paid'),('c4','property','settled'),('c5','motor','unknown') AS v(id,line,status)), m AS (SELECT * FROM VALUES ('motor','open','pending'),('motor','paid','closed'),('property','registered','pending'),('property','settled','closed') AS v(line,status,canonical)) SELECT c.line,coalesce(m.canonical,'quarantine') AS disposition,count(*) AS n FROM c LEFT JOIN m ON c.line=m.line AND c.status=m.status GROUP BY c.line,coalesce(m.canonical,'quarantine') ORDER BY c.line,disposition;

@@ -1,0 +1,83 @@
+{
+  "notice": "Synthetic only; schema compatible with utility reference algorithms",
+  "assets": [
+    {
+      "id": "line1"
+    },
+    {
+      "id": "line2"
+    }
+  ],
+  "telemetry": [
+    {
+      "id": "e1",
+      "asset": "line1",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:02:00+00:00",
+      "value": 20,
+      "unit": "degC"
+    },
+    {
+      "id": "e1",
+      "asset": "line1",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:02:00+00:00",
+      "value": 20,
+      "unit": "degC"
+    },
+    {
+      "id": "e2",
+      "asset": "line2",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:20:00+00:00",
+      "value": 30,
+      "unit": "degC"
+    },
+    {
+      "id": "e3",
+      "asset": "line2",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:02:00+00:00",
+      "value": 40,
+      "unit": "degC"
+    }
+  ],
+  "maintenance": {
+    "train": [
+      {
+        "asset": "m1",
+        "cutoff_utc": "2026-01-01T00:00:00+00:00",
+        "label_observed_utc": "2026-01-02T00:00:00+00:00",
+        "vibration": 1,
+        "temperature": 30,
+        "label": 0
+      },
+      {
+        "asset": "m2",
+        "cutoff_utc": "2026-01-02T00:00:00+00:00",
+        "label_observed_utc": "2026-01-03T00:00:00+00:00",
+        "vibration": 5,
+        "temperature": 35,
+        "label": 1
+      }
+    ],
+    "test": [
+      {
+        "asset": "m3",
+        "cutoff_utc": "2026-01-10T00:00:00+00:00",
+        "label_observed_utc": "2026-01-11T00:00:00+00:00",
+        "vibration": 2,
+        "temperature": 30,
+        "label": 0
+      },
+      {
+        "asset": "m4",
+        "cutoff_utc": "2026-01-10T00:00:00+00:00",
+        "label_observed_utc": "2026-01-11T00:00:00+00:00",
+        "vibration": 6,
+        "temperature": 40,
+        "label": 1
+      }
+    ]
+  }
+}

@@ -32,3 +32,6 @@ Use `energy-utility-accelerator/README.md` and catalog for fictional utility arc
 
 ## V3.8 competency assessment
 Use `competency-assessment/README.md` and `review-protocol.md` for personal learning assessment. Preserve original 32 targets and 180 hours. Separate unassisted and AI-assisted baseline/current bundles. Never invent learner levels, scores, independent reviewers or evidence. L3+ requires observed experiment/troubleshooting; L4 additionally independent defense and repeatable decision evidence. No automated conversion from dimension or simulator scores to levels. Keep all actual assessment inputs and outputs private; workbook is a manual tracker, not certification or customer evidence.
+
+## V3.9 industry accelerators
+Use `industry-accelerators/README.md` and sector catalog for the six original non-utility scenarios. Reuse V3.1–V3.8 evidence, labs, finance, simulation and competency frameworks. Industry references do not establish regulatory compliance, and all proposed clauses/PoV thresholds require actual owner approval. Synthetic results are not workspace evidence. No automatic operational actions, commitments or real customer data in Git. Keep actual outputs private.

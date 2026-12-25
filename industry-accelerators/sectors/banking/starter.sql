@@ -1,0 +1,3 @@
+-- Read-only inline synthetic subset. No actual source connection or native execution here.
+-- Review in authorized sandbox; this does not test identity, workload performance or production semantics.
+WITH t AS (SELECT * FROM VALUES ('t1',1,'E1','USD',1000,'active'),('t1',2,'E1','USD',1200,'active'),('t2',1,'E1','USD',-200,'active'),('t3',1,'E2','EUR',700,'active'),('t4',1,'E1','USD',400,'active'),('t4',2,'E1','USD',400,'cancelled') AS v(id,rev,entity,currency,minor,status)), ranked AS (SELECT *,row_number() OVER(PARTITION BY id ORDER BY rev DESC) AS rn FROM t) SELECT entity,currency,sum(minor) AS total_minor FROM ranked WHERE rn=1 AND status='active' GROUP BY entity,currency ORDER BY entity,currency;

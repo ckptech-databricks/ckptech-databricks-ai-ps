@@ -1,0 +1,5 @@
+# Demonstration runbook
+
+20-minute workshop per industry: 0–3 discovery and conflict; 3–6 architecture and boundaries; 6–12 run local fixture and explain expected/failure outputs; 12–16 PoV and migration; 16–20 commercial options, open evidence and conditional executive decision. Run only selected sector or all with shared runner. Inspect actual local JSON and checksums. No screenshots of invented Databricks output.
+
+For a native demo, review the sector's starter.sql (inline VALUES and SELECT only). Run manually in an approved isolated warehouse/notebook with budget and permissions, record raw results and query ID privately. SQL starters demonstrate subset logic, not full parity, streaming, access enforcement, ML or AI serving. Use V3.4 approved labs for actual tests; no workspace connection from CLI. For model/retrieval tests use held-out datasets and independent judgments; no deployment or automatic actions. If failure occurs, preserve logs, stop and use fresh private output folder. No actual customer data or price in public repo.
