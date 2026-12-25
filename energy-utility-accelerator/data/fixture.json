@@ -1,0 +1,355 @@
+{
+  "notice": "Original fictional training data, not measurements or actual topology.",
+  "assets": [
+    {
+      "id": "A1",
+      "kind": "pump"
+    },
+    {
+      "id": "A2",
+      "kind": "meter"
+    }
+  ],
+  "telemetry": [
+    {
+      "id": "e1",
+      "asset": "A1",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:02:00+00:00",
+      "value": 12,
+      "unit": "kW"
+    },
+    {
+      "id": "e2",
+      "asset": "A2",
+      "event_utc": "2026-01-01T00:02:00+00:00",
+      "arrival_utc": "2026-01-01T00:03:00+00:00",
+      "value": 20,
+      "unit": "kW"
+    },
+    {
+      "id": "e1",
+      "asset": "A1",
+      "event_utc": "2026-01-01T00:01:00+00:00",
+      "arrival_utc": "2026-01-01T00:02:00+00:00",
+      "value": 12,
+      "unit": "kW"
+    },
+    {
+      "id": "e3",
+      "asset": "A1",
+      "event_utc": "2026-01-01T00:03:00+00:00",
+      "arrival_utc": "2026-01-01T00:20:00+00:00",
+      "value": 15,
+      "unit": "kW"
+    },
+    {
+      "id": "e4",
+      "asset": "A1",
+      "event_utc": "2026-01-01T00:04:00+00:00",
+      "arrival_utc": "2026-01-01T00:05:00+00:00",
+      "value": 8,
+      "unit": "kW"
+    },
+    {
+      "id": "e4",
+      "asset": "A1",
+      "event_utc": "2026-01-01T00:04:00+00:00",
+      "arrival_utc": "2026-01-01T00:05:00+00:00",
+      "value": 9,
+      "unit": "kW"
+    },
+    {
+      "id": "e5",
+      "asset": "A2",
+      "event_utc": "2026-01-01T00:05:00+00:00",
+      "arrival_utc": "2026-01-01T00:06:00+00:00",
+      "value": 30,
+      "unit": "degC"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t1",
+      "rev": 1,
+      "recorded_utc": "2026-01-01T01:00:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "10",
+      "price": "50",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "t1",
+      "rev": 3,
+      "recorded_utc": "2026-01-01T03:00:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "12",
+      "price": "50",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "t1",
+      "rev": 2,
+      "recorded_utc": "2026-01-01T02:00:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "11",
+      "price": "50",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "t2",
+      "rev": 1,
+      "recorded_utc": "2026-01-01T01:30:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "3",
+      "price": "20",
+      "currency": "EUR",
+      "status": "active"
+    },
+    {
+      "id": "t3",
+      "rev": 1,
+      "recorded_utc": "2026-01-01T01:00:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "5",
+      "price": "-10",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "t3",
+      "rev": 2,
+      "recorded_utc": "2026-01-01T04:00:00+00:00",
+      "market_day": "2026-01-01",
+      "interval_utc": "2026-01-01T00:00:00+00:00",
+      "mwh": "5",
+      "price": "-10",
+      "currency": "USD",
+      "status": "cancelled"
+    }
+  ],
+  "trade_cutoff": "2026-01-01T04:30:00+00:00",
+  "maintenance": {
+    "train": [
+      {
+        "asset": "M1",
+        "cutoff_utc": "2026-01-01T00:00:00+00:00",
+        "vibration": 1,
+        "temperature": 41,
+        "label": 0,
+        "label_observed_utc": "2026-01-02T00:00:00+00:00"
+      },
+      {
+        "asset": "M2",
+        "cutoff_utc": "2026-01-02T00:00:00+00:00",
+        "vibration": 2,
+        "temperature": 42,
+        "label": 0,
+        "label_observed_utc": "2026-01-03T00:00:00+00:00"
+      },
+      {
+        "asset": "M1",
+        "cutoff_utc": "2026-01-03T00:00:00+00:00",
+        "vibration": 5,
+        "temperature": 45,
+        "label": 1,
+        "label_observed_utc": "2026-01-04T00:00:00+00:00"
+      },
+      {
+        "asset": "M2",
+        "cutoff_utc": "2026-01-04T00:00:00+00:00",
+        "vibration": 6,
+        "temperature": 46,
+        "label": 1,
+        "label_observed_utc": "2026-01-05T00:00:00+00:00"
+      }
+    ],
+    "test": [
+      {
+        "asset": "M3",
+        "cutoff_utc": "2026-01-10T00:00:00+00:00",
+        "vibration": 2,
+        "temperature": 42,
+        "label": 0,
+        "label_observed_utc": "2026-01-11T00:00:00+00:00"
+      },
+      {
+        "asset": "M4",
+        "cutoff_utc": "2026-01-11T00:00:00+00:00",
+        "vibration": 5,
+        "temperature": 45,
+        "label": 1,
+        "label_observed_utc": "2026-01-12T00:00:00+00:00"
+      },
+      {
+        "asset": "M3",
+        "cutoff_utc": "2026-01-12T00:00:00+00:00",
+        "vibration": 4,
+        "temperature": 44,
+        "label": 0,
+        "label_observed_utc": "2026-01-13T00:00:00+00:00"
+      },
+      {
+        "asset": "M4",
+        "cutoff_utc": "2026-01-13T00:00:00+00:00",
+        "vibration": 6,
+        "temperature": 46,
+        "label": 1,
+        "label_observed_utc": "2026-01-14T00:00:00+00:00"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "version": 1,
+      "text": "pump routine inspection",
+      "roles": [
+        "operator",
+        "engineer"
+      ]
+    },
+    {
+      "id": "D2",
+      "version": 1,
+      "text": "feeder maintenance bulletin",
+      "roles": [
+        "operator",
+        "engineer"
+      ]
+    },
+    {
+      "id": "D3",
+      "version": 1,
+      "text": "pump restricted specialist bulletin",
+      "roles": [
+        "engineer"
+      ]
+    },
+    {
+      "id": "D4",
+      "version": 1,
+      "text": "feeder additional inspection bulletin",
+      "roles": [
+        "operator",
+        "engineer"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pump",
+      "roles": [
+        "operator",
+        "engineer"
+      ]
+    },
+    {
+      "id": "feeder",
+      "roles": [
+        "operator",
+        "engineer"
+      ]
+    },
+    {
+      "id": "bulletin",
+      "roles": [
+        "operator",
+        "engineer"
+      ],
+      "doc": "D2"
+    },
+    {
+      "id": "restricted",
+      "roles": [
+        "engineer"
+      ],
+      "doc": "D3"
+    },
+    {
+      "id": "extra",
+      "roles": [
+        "operator",
+        "engineer"
+      ],
+      "doc": "D4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "g1",
+      "from": "pump",
+      "to": "feeder",
+      "roles": [
+        "operator",
+        "engineer"
+      ],
+      "provenance": "synthetic relationship g1"
+    },
+    {
+      "id": "g2",
+      "from": "feeder",
+      "to": "bulletin",
+      "roles": [
+        "operator",
+        "engineer"
+      ],
+      "provenance": "synthetic relationship g2"
+    },
+    {
+      "id": "g3",
+      "from": "feeder",
+      "to": "restricted",
+      "roles": [
+        "operator",
+        "engineer"
+      ],
+      "provenance": "synthetic relationship g3"
+    },
+    {
+      "id": "g4",
+      "from": "feeder",
+      "to": "extra",
+      "roles": [
+        "engineer"
+      ],
+      "provenance": "synthetic relationship g4"
+    }
+  ],
+  "retrieval_cases": [
+    {
+      "id": "q1",
+      "role": "operator",
+      "query": "pump",
+      "start": "pump",
+      "expected": [
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "id": "q2",
+      "role": "unknown",
+      "query": "pump",
+      "start": "pump",
+      "expected": []
+    },
+    {
+      "id": "q3",
+      "role": "operator",
+      "query": "feeder maintenance",
+      "start": "feeder",
+      "expected": [
+        "D2"
+      ]
+    }
+  ]
+}

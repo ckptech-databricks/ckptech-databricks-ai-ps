@@ -1,0 +1,178 @@
+[
+  {
+    "id": "EU01",
+    "name": "Grid telemetry",
+    "req": [
+      "R1",
+      "R2"
+    ],
+    "claims": [
+      "C03",
+      "C11",
+      "C16"
+    ],
+    "labs": [
+      "L01",
+      "L04",
+      "L08",
+      "L09",
+      "L10"
+    ],
+    "skills": [
+      "databricks-architecture-advisor",
+      "cloud-deployment-advisor",
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "platform_architect",
+      "security_reviewer",
+      "data_performance"
+    ],
+    "decision": "Choose approved export cadence and streaming versus batch based on freshness and isolation.",
+    "source": "SCADA/historian/AMI approved export (no direct control path)",
+    "flow": "Approved one-way export → landing → raw append-only telemetry → validated/deduplicated events → interval aggregates and operational analytics.",
+    "grain": "Event ID, asset ID, event/arrival UTC, measurement type, value, unit, source sequence; preserve raw and quarantined rows.",
+    "test": "Offline replay, duplicates, conflicting IDs and late records; live peak/replay, freshness and allowed/denied paths.",
+    "owner": "Grid operations and security",
+    "failure": "No write-back; on gap or failed isolation stop promotion, retain last approved operational system."
+  },
+  {
+    "id": "EU02",
+    "name": "ETRM analytics",
+    "req": [
+      "R2",
+      "R4"
+    ],
+    "claims": [
+      "C14",
+      "C16",
+      "C18"
+    ],
+    "labs": [
+      "L05",
+      "L08",
+      "L10",
+      "L11"
+    ],
+    "skills": [
+      "migration-strategy-advisor",
+      "delta-optimization-advisor",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "data_performance",
+      "commercial_advisor",
+      "platform_architect"
+    ],
+    "decision": "Keep transactional ETRM authoritative; choose approved export/CDC only after source load and semantic tests.",
+    "source": "Read-only trade/settlement snapshots and ordered change feed",
+    "flow": "Read-only snapshot/CDC → immutable revision history → current as-of view with tombstones → currency-specific reconciliation → finance BI.",
+    "grain": "Trade ID + revision; effective interval, recorded timestamp, quantity MWh, signed price, currency, status; retain prior revisions.",
+    "test": "Compare approved source as-of snapshot, replay, cancellation, late update, separate currency totals and market-day rules.",
+    "owner": "Trading operations and finance controller",
+    "failure": "Unexplained difference blocks release. No autonomous trade, booking, settlement or write-back."
+  },
+  {
+    "id": "EU03",
+    "name": "Predictive maintenance",
+    "req": [
+      "R1",
+      "R3"
+    ],
+    "claims": [
+      "C03",
+      "C10",
+      "C21"
+    ],
+    "labs": [
+      "L04",
+      "L08",
+      "L15"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "proof-of-value-advisor"
+    ],
+    "agents": [
+      "ai_architect",
+      "data_performance"
+    ],
+    "decision": "Compare a simple condition-monitoring baseline with a trained model before adopting predictive maintenance.",
+    "source": "Approved condition readings plus CMMS inspection/failure labels",
+    "flow": "Curated asset history → point-in-time feature snapshots → chronological/asset-aware training and validation → advisory score → human maintenance review.",
+    "grain": "Asset ID, feature cutoff, feature window, label horizon, outcome observation time; record feature and model versions.",
+    "test": "Offline threshold classification on synthetic held-out examples; production requires lead time, false alarm/miss cost, time and asset split, monitoring and approval.",
+    "owner": "Asset maintenance engineer and ML reviewer",
+    "failure": "No autonomous work orders or control; abstain or revert to existing approved inspection process."
+  },
+  {
+    "id": "EU04",
+    "name": "Enterprise RAG",
+    "req": [
+      "R3"
+    ],
+    "claims": [
+      "C10",
+      "C20",
+      "C21"
+    ],
+    "labs": [
+      "L06",
+      "L07",
+      "L13",
+      "L15"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "governance-security-advisor"
+    ],
+    "agents": [
+      "ai_architect",
+      "security_reviewer"
+    ],
+    "decision": "Baseline ACL-aware retrieval before answer generation; validate direct and application paths.",
+    "source": "Approved versioned maintenance documents and ACL mapping",
+    "flow": "Document owners → approved ingestion/versioned chunks → governed source and candidate AI Search index → server-side identity and ACL filter → cited answer or abstention.",
+    "grain": "Document ID/version, chunk ID, text, validity, allowed roles, owner; request and citation IDs.",
+    "test": "Offline lexical retrieval only; live actual index, human-labeled answer quality, revocation, direct-path denial, latency and cost.",
+    "owner": "Document owner and CISO",
+    "failure": "Deny unknown identity or stale/invalid ACL; no answer from unauthorized material; review traces privately."
+  },
+  {
+    "id": "EU05",
+    "name": "GraphRAG",
+    "req": [
+      "R3",
+      "R4"
+    ],
+    "claims": [
+      "C10",
+      "C20",
+      "C21",
+      "C22"
+    ],
+    "labs": [
+      "L07",
+      "L13",
+      "L14",
+      "L15"
+    ],
+    "skills": [
+      "enterprise-ai-architect",
+      "architecture-red-team",
+      "finops-tco-advisor"
+    ],
+    "agents": [
+      "ai_architect",
+      "red_team",
+      "commercial_advisor"
+    ],
+    "decision": "Adopt optional graph retrieval only if paired evaluation proves incremental value.",
+    "source": "Approved asset/feeder/document relationships and evidence provenance",
+    "flow": "Same baseline corpus → approved graph projection with node/edge ACLs and versioned evidence → bounded authorized traversal → cited retrieval context → human-reviewed answer.",
+    "grain": "Node ID/type/version, edge ID/source/target/type/provenance/ACL; never infer operational topology from fixture.",
+    "test": "Offline bounded directed traversal with denied node/edge tests; live paired questions, equal ACLs, quality gain and cost/latency ceiling.",
+    "owner": "Data/AI architect and security reviewer",
+    "failure": "Fallback to authorized baseline or abstain; no claim of CIM compliance or automatic graph quality."
+  }
+]

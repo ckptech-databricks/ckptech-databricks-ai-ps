@@ -7,5 +7,6 @@ G05,Public RFP originals located and selected sections reviewed,medium,study lib
 G06,GitHub write access verified,low,repository published,repository admin,verified main commit 1bb90a5 and prior 139-file delta,closed
 G07,V3.3 live runtime evaluation pending,high,Codex 0.180.0 installed on learner Mac but auth and actual agent execution unverified,principal architect,run smoke and council cases with independent trace review,open
 G08,Full feature and region parity audit incomplete,high,customer applicability unverified,platform architect,scoped feature and region checks,open
-G09,V3.6 CI baseline passed,low,149 automated tests and full synthetic simulation passed; no live score,repository admin,run 51721885777 at ef6a4fa; rerun on changes,closed
+G09,V3.6 CI passed; V3.7 run pending,medium,149 prior tests passed,repository admin,verify V3.7 CI,open
 G10,V2 byte equivalence not verified,medium,transmitted artifacts not independently matched,repository admin,compare original ZIP hashes,open
+G11,V3.7 maintenance extension and industry applicability unapproved,high,scope and legal/technical applicability not confirmed,utility business owner and security/finance,approve U09/T7 scope and verify actual standards and market rules,open

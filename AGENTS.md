@@ -26,3 +26,6 @@ Use `commercial-intelligence/README.md`, the Excel model and `calculator.py` for
 
 ## V3.6 customer simulation
 Use `customer-simulator/README.md` for fictional practice. In candidate mode reveal only current challenge and requested facts; future rounds and review focus are facilitator material. Record separate unassisted and assisted sessions, actual assistance and limitations. Optional live persona calls require explicit budget and authorization, no tools or cloud actions. Independent reviewer scores actual learner answers; neither persona nor candidate can approve their own result. Keep all transcripts and reviewer records private.
+
+## V3.7 utility accelerator
+Use `energy-utility-accelerator/README.md` and catalog for fictional utility architecture, data contracts, demonstrations and PoV. Preserve no OT/ETRM write-back and advisory-only maintenance/AI. Industry references are scoped and do not establish regulatory compliance. U09/T7 are proposed extensions only; original R1–R4 policy unchanged. Offline demos and volume envelope are synthetic arithmetic, not workspace evidence or rates. Apply V3.1–V3.6 review workflows, keep actual customer data and results private.

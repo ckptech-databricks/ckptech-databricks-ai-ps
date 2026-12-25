@@ -22,3 +22,6 @@ For R4/S6 use `commercial-intelligence/integration.md` and assign finops-tco-adv
 
 ## V3.6 practice sessions
 For a candidate requesting assisted practice, read `customer-simulator/integration.md` and receive only their current challenge and revealed facts. Use relevant existing skills and agents as authorized; do not read future challenges or score the candidate. Record actual assistance and limitations. Do not confuse role-play statements with real customer evidence.
+
+## V3.7 industry accelerator
+For energy and utility work use `energy-utility-accelerator/catalog.json`, `architecture/README.md` and `integration.md` in that folder. Assign specialists by use case; confirm OT/ETRM read-only boundary, finance semantics, maintenance advisory scope and ACL tests. No production, commercial or regulatory claims from synthetic demonstrations; U09/T7 require approved scope.

@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.6
+# Databricks AI Pre-Sales Workbench V3.7
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -52,6 +52,12 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Interactive customer decision board](customer-simulator/README.md)
 - [Live Codex persona runbook](customer-simulator/live-runbook.md)
 - [Independent leadership scoring](customer-simulator/review-guide.md)
+
+## Energy and utility solution accelerator
+- [Industry offering and five use cases](energy-utility-accelerator/README.md)
+- [Reference architecture suite](energy-utility-accelerator/architecture/README.md)
+- [Demo runbook](energy-utility-accelerator/demo-runbook.md)
+- [PoV and commercial business case](energy-utility-accelerator/presales/business-case.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

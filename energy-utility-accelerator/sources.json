@@ -1,0 +1,98 @@
+[
+  {
+    "id": "I01",
+    "title": "NIST SP 800-82 Rev 3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+    "scope": "OT security, safety and reliability context",
+    "limit": "Guidance, not customer compliance or mandated one-way design.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I02",
+    "title": "IEC 61970-301:2020+AMD1:2022 public abstract",
+    "url": "https://webstore.iec.ch/en/publication/74467",
+    "scope": "CIM concept for utility objects and relationships",
+    "limit": "Abstract only; no licensed standard copied, no schema/profile conformance claim.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I03",
+    "title": "PJM Energy Market",
+    "url": "https://www.pjm.com/markets-and-operations/energy",
+    "scope": "Example day-ahead and real-time electricity market distinctions",
+    "limit": "PJM-specific; not a general settlement formula.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I04",
+    "title": "PJM Billing, Settlements & Credit",
+    "url": "https://www.pjm.com/markets-and-operations/billing-settlements-and-credit/",
+    "scope": "Accounting/billing and reconciliation example",
+    "limit": "Market rules/fees/intervals must be confirmed locally.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I05",
+    "title": "US DOE FEMP O&M challenges",
+    "url": "https://www.energy.gov/cmei/femp/operations-and-maintenance-challenges-and-solutions",
+    "scope": "Performance data and maintenance program context",
+    "limit": "Federal facility O&M guidance, not utility ML effectiveness evidence.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "I06",
+    "title": "CERC current regulations index",
+    "url": "https://www.cercind.gov.in/Current_reg.html",
+    "scope": "India-specific grid code and settlement regulatory discovery",
+    "limit": "Index only; no legal interpretation or claim of compliance; review actual current instruments with counsel.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P01",
+    "title": "Databricks medallion architecture",
+    "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+    "scope": "Layered data quality",
+    "limit": "AWS documentation; applicability unverified.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P02",
+    "title": "Lakeflow AUTO CDC",
+    "url": "https://docs.databricks.com/aws/en/ldp/cdc",
+    "scope": "Ordered CDC and snapshot API options",
+    "limit": "Edition and source requirements must be verified.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P03",
+    "title": "Databricks ML lifecycle",
+    "url": "https://docs.databricks.com/aws/en/machine-learning/concepts/ml-lifecycle",
+    "scope": "Training, tracking, staged promotion and monitoring",
+    "limit": "No model trained in workspace.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P04",
+    "title": "AI Search",
+    "url": "https://docs.databricks.com/aws/en/ai-search/ai-search",
+    "scope": "Candidate search/retrieval options",
+    "limit": "Features may vary; no native GraphRAG guarantee.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P05",
+    "title": "AI Search filtering",
+    "url": "https://docs.databricks.com/aws/en/ai-search/filtering-guide",
+    "scope": "Endpoint-specific filtering",
+    "limit": "Filters alone do not establish authorization.",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "P06",
+    "title": "MLflow GenAI evaluation",
+    "url": "https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/concepts/eval-harness",
+    "scope": "Evaluation datasets and scorers",
+    "limit": "Calibrate with independent human judgments; not run.",
+    "checked": "2026-12-25"
+  }
+]

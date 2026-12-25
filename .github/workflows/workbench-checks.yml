@@ -22,6 +22,10 @@ jobs:
       - run: python customer-simulator/simulator.py check
       - name: Execute synthetic customer simulation flow
         run: python customer-simulator/simulator.py smoke --out "$(mktemp -d)/session"
+      - run: python energy-utility-accelerator/demo.py check
+      - name: Execute all five synthetic utility demos
+        run: python energy-utility-accelerator/demo.py run all --out "$(mktemp -d)/demo"
+      - run: python energy-utility-accelerator/commercial/envelope.py
       - run: python -m unittest discover -s tests -v
       - run: python orchestration/workbench.py plan examples/utility
       - name: Verify incomplete scenario is blocked
