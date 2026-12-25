@@ -1,5 +1,5 @@
 id,gap,severity,impact,owner,next evidence,status
-G01,V3.8 assessment and tracker authored; no learner baseline,high,actual proficiency unknown,learner/mentor,complete independent review of real challenges in each mode,open
+G01,V3.8 assessment and blank tracker tested; no learner baseline,high,actual proficiency unknown,learner/mentor,complete independent review of real challenges in each mode,open
 G02,No customer cloud/region/tier,high,feature scope and security unknown,customer architect,approved deployment context,open
 G03,V3.5 illustrative Excel and Python models tested; real inputs missing,high,no customer TCO or savings claim,FinOps/engineering,approved equivalent-workload evidence and effective rates,open
 G04,V3.4 offline lab fixtures 15 of 15 passed; live Databricks labs not run,high,actual architecture performance and controls unverified,learner/specialist,approved workspace logs and reviewed observations,open
@@ -7,6 +7,6 @@ G05,Public RFP originals located and selected sections reviewed,medium,study lib
 G06,GitHub write access verified,low,repository published,repository admin,verified main commit 1bb90a5 and prior 139-file delta,closed
 G07,V3.3 live runtime evaluation pending,high,Codex 0.180.0 installed on learner Mac but auth and actual agent execution unverified,principal architect,run smoke and council cases with independent trace review,open
 G08,Full feature and region parity audit incomplete,high,customer applicability unverified,platform architect,scoped feature and region checks,open
-G09,V3.7 CI passed; V3.8 run pending,medium,180 baseline tests passed,repository admin,verify V3.8 CI,open
+G09,V3.8 CI baseline passed,low,212 automated tests and blank baseline smoke passed,repository admin,run 51724434628 at cdbfafc; rerun on changes,closed
 G10,V2 byte equivalence not verified,medium,transmitted artifacts not independently matched,repository admin,compare original ZIP hashes,open
 G11,V3.7 maintenance extension and industry applicability unapproved,high,scope and legal/technical applicability not confirmed,utility business owner and security/finance,approve U09/T7 scope and verify actual standards and market rules,open
