@@ -23,3 +23,6 @@ Read `architecture-validation-labs/README.md`, `integration.md` and `evidence-co
 
 ## V3.5 commercial intelligence
 Use `commercial-intelligence/README.md`, the Excel model and `calculator.py` for illustrative workload economics only. Never equate DBUs, credits and CUs or treat hypothetical inputs as quotes. Confirm equivalent workload, security and actual capacity; use V3.4 L11 and relevant matched-workload labs for actual metering, invoice and contract evidence. No customer commitments, fabricated savings or automatic approval. Keep real inputs and outputs private.
+
+## V3.6 customer simulation
+Use `customer-simulator/README.md` for fictional practice. In candidate mode reveal only current challenge and requested facts; future rounds and review focus are facilitator material. Record separate unassisted and assisted sessions, actual assistance and limitations. Optional live persona calls require explicit budget and authorization, no tools or cloud actions. Independent reviewer scores actual learner answers; neither persona nor candidate can approve their own result. Keep all transcripts and reviewer records private.

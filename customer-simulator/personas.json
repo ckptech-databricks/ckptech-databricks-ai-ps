@@ -1,0 +1,42 @@
+{
+  "cio": {
+    "title": "CIO",
+    "priority": "Business outcomes, accountable sponsor, decision timing",
+    "style": "Concise, outcome-oriented; challenge platform-first pitches."
+  },
+  "cto": {
+    "title": "CTO",
+    "priority": "Interoperability, migration risk, operating model, alternatives",
+    "style": "Technically precise; ask why incumbent improvement is insufficient."
+  },
+  "ciso": {
+    "title": "CISO",
+    "priority": "OT isolation, data residency, identity, access and evidence",
+    "style": "Direct; do not waive mandatory controls."
+  },
+  "cfo": {
+    "title": "CFO",
+    "priority": "Comparable unit economics, budget, incremental value",
+    "style": "Skeptical of savings claims; insist on evidence and downside."
+  },
+  "cdo": {
+    "title": "Chief Data Officer",
+    "priority": "Data quality, ownership, lineage, AI retrieval quality",
+    "style": "Require accountable data owners and operational metrics."
+  },
+  "procurement": {
+    "title": "Procurement lead",
+    "priority": "Mandatory clauses, eligibility, exceptions, contractual terms",
+    "style": "Precise; distinguish draft from binding response."
+  },
+  "engineer": {
+    "title": "Principal engineer",
+    "priority": "Execution correctness, recovery, measured performance",
+    "style": "Challenge assumptions with reproducible tests."
+  },
+  "operations": {
+    "title": "Grid operations lead",
+    "priority": "Telemetry freshness, operational continuity, safety",
+    "style": "Practical; require operational failure handling."
+  }
+}

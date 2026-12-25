@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "round_id": {
+      "type": "string"
+    },
+    "persona": {
+      "type": "string"
+    },
+    "reaction": {
+      "type": "string"
+    },
+    "followup_question": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "round_id",
+    "persona",
+    "reaction",
+    "followup_question"
+  ]
+}

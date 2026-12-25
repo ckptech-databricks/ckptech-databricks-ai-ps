@@ -1,4 +1,4 @@
-# Databricks AI Pre-Sales Workbench V3.5
+# Databricks AI Pre-Sales Workbench V3.6
 
 Start with [orchestration](orchestration/README.md). The original 23 learning folders are preserved under `docs/`.
 
@@ -47,6 +47,11 @@ Start with [orchestration](orchestration/README.md). The original 23 learning fo
 - [Commercial intelligence toolkit](commercial-intelligence/README.md)
 - [Editable Excel model](commercial-intelligence/models/workbench-v3.5-finops.xlsx)
 - [Methodology and source register](commercial-intelligence/methodology.md)
+
+## Customer simulation
+- [Interactive customer decision board](customer-simulator/README.md)
+- [Live Codex persona runbook](customer-simulator/live-runbook.md)
+- [Independent leadership scoring](customer-simulator/review-guide.md)
 
 ## Operations
 - [Specialist contracts](specialist-engineers/README.md)

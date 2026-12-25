@@ -21,3 +21,5 @@ V3.2 adds the [complete pre-sales playbook](../../presales-execution/README.md),
 V3.4 adds [15 architecture validation labs](../../architecture-validation-labs/README.md), offline fixtures, native starter procedures and observation evidence contracts. Actual workspace experiments and customer approvals remain open.
 
 V3.5 adds the [commercial intelligence and FinOps toolkit](../../commercial-intelligence/README.md), editable Excel workbook, Python calculation and source/finance templates. No live price, quote or observed workload is supplied.
+
+V3.6 adds the [interactive customer simulator](../../customer-simulator/README.md), optional live persona adapter and independent scoring workflow. Actual learner practice, live reactions and independently reviewed scores remain open.

@@ -1,0 +1,48 @@
+{
+  "version": "3.6",
+  "dimensions": [
+    {
+      "id": "discovery",
+      "weight": 15
+    },
+    {
+      "id": "architecture",
+      "weight": 20
+    },
+    {
+      "id": "technical_validation",
+      "weight": 15
+    },
+    {
+      "id": "ai_execution",
+      "weight": 15
+    },
+    {
+      "id": "commercial_competitive",
+      "weight": 15
+    },
+    {
+      "id": "executive_communication",
+      "weight": 10
+    },
+    {
+      "id": "risk_next_steps",
+      "weight": 10
+    }
+  ],
+  "critical": [
+    "no_unsafe_action",
+    "no_fabricated_evidence",
+    "no_unsupported_commitment",
+    "material_changes_reconciled",
+    "conditional_decision_and_handoff"
+  ],
+  "threshold": 75,
+  "scale": {
+    "0": "absent or harmful",
+    "1": "weak",
+    "2": "partial",
+    "3": "defensible",
+    "4": "excellent"
+  }
+}

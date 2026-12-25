@@ -19,3 +19,6 @@ Map V3.2 PoV hypotheses to `architecture-validation-labs/integration.md` and use
 
 ## V3.5 commercial workflow
 For R4/S6 use `commercial-intelligence/integration.md` and assign finops-tco-advisor plus commercial and evidence reviewers. Generate scenario models and evidence requests; no vendor ranking or commitment from synthetic values. Real contract, workload and gate evidence remain mandatory.
+
+## V3.6 practice sessions
+For a candidate requesting assisted practice, read `customer-simulator/integration.md` and receive only their current challenge and revealed facts. Use relevant existing skills and agents as authorized; do not read future challenges or score the candidate. Record actual assistance and limitations. Do not confuse role-play statements with real customer evidence.

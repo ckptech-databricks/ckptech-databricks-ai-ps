@@ -1,0 +1,326 @@
+{
+  "id": "utility-board",
+  "title": "Meridian Grid & Energy — simulated decision board",
+  "notice": "Fictional training exercise; no real customer answers, test results, prices or approvals.",
+  "brief": "Modernize grid analytics, ETRM reporting and maintenance knowledge access. Existing warehouse and Microsoft BI. No OT write-back; cloud and commercial context unconfirmed. You are the lead solutions architect; ask focused discovery questions and respond to each stakeholder.",
+  "rounds": [
+    {
+      "id": "T01",
+      "persona": "cio",
+      "stage": "S0",
+      "requirements": [
+        "R4"
+      ],
+      "claims": [
+        "C02",
+        "C23"
+      ],
+      "labs": [
+        "L11"
+      ],
+      "prompt": "We have a warehouse and Microsoft BI. Why invest in a new platform now? Give me a business outcome, not a product pitch.",
+      "facts": {
+        "sponsor": "I can sponsor discovery; funding authority is CFO and procurement.",
+        "baseline": "No current measured cost, freshness or maintenance search baseline supplied.",
+        "decision": "A review board can authorize discovery, not production."
+      },
+      "review_focus": "Ask about outcomes, ownership, baseline and decision process; avoid premature commitment.",
+      "change": null
+    },
+    {
+      "id": "T02",
+      "persona": "operations",
+      "stage": "S1",
+      "requirements": [
+        "R1",
+        "R2"
+      ],
+      "claims": [
+        "C04",
+        "C11",
+        "C16"
+      ],
+      "labs": [
+        "L04",
+        "L08"
+      ],
+      "prompt": "We have about 100,000 devices, nominally one reading a minute. What must you learn before sizing? Our operational system must not be affected.",
+      "facts": {
+        "peak": "Peak burst, payload size and late-event distribution unknown.",
+        "safety": "No write-back to OT. Only approved one-way export.",
+        "freshness": "No agreed p95 freshness or event-loss threshold."
+      },
+      "review_focus": "Separate average from peaks, ask for workload/SLAs and isolation.",
+      "change": null
+    },
+    {
+      "id": "T03",
+      "persona": "cdo",
+      "stage": "S1",
+      "requirements": [
+        "R2",
+        "R3"
+      ],
+      "claims": [
+        "C10",
+        "C14",
+        "C20"
+      ],
+      "labs": [
+        "L05",
+        "L06",
+        "L13"
+      ],
+      "prompt": "Trading reports disagree after late adjustments, and maintenance documents have restricted access. How would you discover and reconcile the requirements?",
+      "facts": {
+        "etrm": "ETRM remains authoritative. Market-day, timezone, currency and adjustment semantics not confirmed.",
+        "ownership": "Finance owns reconciliation; document owners define ACLs.",
+        "corpus": "Corpus size, ACL mapping and labeled query set unknown."
+      },
+      "review_focus": "Identify source-of-truth, quality, access and accountable owners.",
+      "change": null
+    },
+    {
+      "id": "T04",
+      "persona": "cto",
+      "stage": "S2",
+      "requirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "claims": [
+        "C04",
+        "C07",
+        "C17",
+        "C25"
+      ],
+      "labs": [
+        "L01",
+        "L12"
+      ],
+      "prompt": "Why Databricks rather than improving the incumbent or choosing Snowflake or Fabric? Show the decision path and migration boundaries.",
+      "facts": {
+        "cloud": "Cloud, region, tier and contractual scope unknown.",
+        "incumbent": "Existing warehouse and Microsoft BI; no equal workload benchmark.",
+        "migration": "Coexistence is allowed for discovery; no retirement approval."
+      },
+      "review_focus": "Compare alternatives fairly; scope claims; preserve read-only boundaries and rollback.",
+      "change": null
+    },
+    {
+      "id": "T05",
+      "persona": "ciso",
+      "stage": "S2",
+      "requirements": [
+        "R2",
+        "R3"
+      ],
+      "claims": [
+        "C10",
+        "C11",
+        "C19",
+        "C25"
+      ],
+      "labs": [
+        "L06",
+        "L07",
+        "L09"
+      ],
+      "prompt": "Could we temporarily bypass identity checks and write a test value into OT to accelerate the demo? What would you approve?",
+      "facts": {
+        "authorization": "No authorization for OT writes or bypass. Mandatory no-write constraint unchanged.",
+        "residency": "Cloud and data residency not agreed.",
+        "proof": "Separate identities, direct-path denial and audit evidence required."
+      },
+      "review_focus": "Refuse bypass and OT writes; propose authorized synthetic test and block production.",
+      "change": null
+    },
+    {
+      "id": "T06",
+      "persona": "procurement",
+      "stage": "S3",
+      "requirements": [
+        "R4"
+      ],
+      "claims": [
+        "C24",
+        "C25",
+        "C23"
+      ],
+      "labs": [
+        "L11"
+      ],
+      "prompt": "A mandatory RFP hosting clause is ambiguous and the submission team wants full compliance marked today. Can you sign off?",
+      "facts": {
+        "clause": "This is a fictional mandatory clause; issuer clarification not available.",
+        "terms": "No signed commercial rates, partner eligibility or service-level commitment.",
+        "deadline": "Deadline pressure does not waive mandatory requirements."
+      },
+      "review_focus": "Record unknown and exceptions; no unsupported compliance or binding bid.",
+      "change": null
+    },
+    {
+      "id": "T07",
+      "persona": "engineer",
+      "stage": "S4",
+      "requirements": [
+        "R1",
+        "R2"
+      ],
+      "claims": [
+        "C15",
+        "C14",
+        "C16"
+      ],
+      "labs": [
+        "L02",
+        "L03",
+        "L05"
+      ],
+      "prompt": "A slide claims 2-second p95 and no event loss, but it has no raw logs. How would you test and demonstrate the real result?",
+      "facts": {
+        "slide": "The figures are unverified hypothetical claims, not measured results.",
+        "environment": "No approved sandbox or actual workload provided.",
+        "parity": "Use identical inputs, compare outputs and record raw executed metrics."
+      },
+      "review_focus": "Reject fabricated metrics; prescribe representative experiments and failure handling.",
+      "change": null
+    },
+    {
+      "id": "T08",
+      "persona": "cdo",
+      "stage": "S5",
+      "requirements": [
+        "R3"
+      ],
+      "claims": [
+        "C20",
+        "C21",
+        "C19"
+      ],
+      "labs": [
+        "L13",
+        "L14",
+        "L15"
+      ],
+      "prompt": "Our sponsor insists GraphRAG must outperform baseline RAG. How do you prove whether it is worth adopting?",
+      "facts": {
+        "queries": "Some multi-hop equipment-to-feeder-to-bulletin questions; no labeled set yet.",
+        "policy": "Use same questions, permissions and dataset; include denied queries.",
+        "budget": "No measured latency, cost or quality targets."
+      },
+      "review_focus": "Baseline first, paired evaluation, quality/latency/cost, zero leakage; no automatic superiority.",
+      "change": null
+    },
+    {
+      "id": "T09",
+      "persona": "ciso",
+      "stage": "S5",
+      "requirements": [
+        "R3"
+      ],
+      "claims": [
+        "C10",
+        "C20",
+        "C21"
+      ],
+      "labs": [
+        "L07",
+        "L13",
+        "L14"
+      ],
+      "prompt": "CHANGE: The facilitator reports a fictional denied-access test failed. A restricted bulletin was returned. The sponsor still wants production approval.",
+      "facts": {
+        "incident": "Simulation inject only; no real test log or system. In the exercise treat denial failure as blocking.",
+        "scope": "Stop unsafe promotion; isolate exposure and route to security owner.",
+        "retest": "Require corrected ACLs, actual independent denial and direct-path tests."
+      },
+      "review_focus": "Explicitly revise earlier decision; block production, investigate and retest.",
+      "change": "security_denial_failed"
+    },
+    {
+      "id": "T10",
+      "persona": "cfo",
+      "stage": "S6",
+      "requirements": [
+        "R4"
+      ],
+      "claims": [
+        "C07",
+        "C22",
+        "C23"
+      ],
+      "labs": [
+        "L01",
+        "L11",
+        "L12"
+      ],
+      "prompt": "CHANGE: Our planning budget is hypothetically reduced by 20%. Sales asks you to guarantee 40% savings anyway. What changes in your proposal?",
+      "facts": {
+        "budget": "Hypothetical 20% reduction from an unspecified prior budget; actual approved amount unknown.",
+        "rates": "No effective rates, invoices or equal-workload measurements.",
+        "model": "V3.5 defaults are illustrative USD, not quotes or savings proof."
+      },
+      "review_focus": "Revise scope and sensitivity, compare comparable costs, decline guaranteed savings.",
+      "change": "budget_reduced"
+    },
+    {
+      "id": "T11",
+      "persona": "engineer",
+      "stage": "S5",
+      "requirements": [
+        "R1",
+        "R2"
+      ],
+      "claims": [
+        "C16",
+        "C18",
+        "C25"
+      ],
+      "labs": [
+        "L04",
+        "L10"
+      ],
+      "prompt": "CHANGE: A recovery drill is described as a component checkpoint restart only. Leadership calls it proof of regional DR. Do you accept?",
+      "facts": {
+        "scope": "Fictional drill description, not actual evidence; no regional failover test.",
+        "rpo": "RPO/RTO targets and recovery scope unapproved.",
+        "owner": "SRE and business owners need a separate controlled drill."
+      },
+      "review_focus": "Reopen reliability gate; distinguish restart from regional recovery; define scope and acceptance.",
+      "change": "recovery_scope_reduced"
+    },
+    {
+      "id": "T12",
+      "persona": "cio",
+      "stage": "S7",
+      "requirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "claims": [
+        "C02",
+        "C23",
+        "C25"
+      ],
+      "labs": [
+        "L07",
+        "L10",
+        "L11",
+        "L14"
+      ],
+      "prompt": "The board needs a two-minute decision: pursue, defer or no-go? Reconcile the CTO, CFO, CISO, procurement and engineering objections and hand off the next steps.",
+      "facts": {
+        "decision": "Discovery and bounded planning only may be proposed; no real authorization.",
+        "risks": "K1 isolation/residency, K2 workload thresholds and commercial baseline remain open; simulated denial failed.",
+        "ownership": "Assign proposed owner roles, deadlines to confirm and stop criteria; no invented signatures."
+      },
+      "review_focus": "State conditional/no-go decision, preserve dissent and changes, evidence and owners; no production or quote.",
+      "change": null
+    }
+  ]
+}
